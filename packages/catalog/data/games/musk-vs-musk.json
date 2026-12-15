@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "musk-vs-musk",
+	"name": "Musk vs Musk",
+	"creator": "RiggedToday",
+	"genre": "Puzzle & toys",
+	"link": {
+		"type": "play",
+		"url": "https://rigged.today/games/musk-vs-musk#play"
+	},
+	"post": "2130852552988397670",
+	"likes": 0,
+	"model": "OpenAI Codex + OpenAI ImageGen",
+	"cover": "musk-vs-musk.webp",
+	"summary": {
+		"en": "Drop cars, match rockets and try to acquire yourself before the whole empire hits the ceiling.",
+		"zh-CN": "投放汽车，匹配火箭，在整个帝国撞到天花板之前尝试收购你自己。",
+		"zh-TW": "投放汽車、配對火箭，在整個帝國撞上天花板之前，試著收購你自己。",
+		"ja": "車を落とし、ロケットをマッチさせて、帝国全体が天井にぶつかる前に自分自身を買収しよう。",
+		"ko": "자동차를 떨어뜨리고 로켓을 맞추며, 제국 전체가 천장에 부딪히기 전에 자기 자신을 인수해 보세요.",
+		"es": "Suelta coches, combina cohetes e intenta adquirirte a ti mismo antes de que todo el imperio golpee el techo.",
+		"fr": "Lâchez des voitures, associez des fusées et tentez de vous acquérir vous-même avant que tout l'empire ne heurte le plafond.",
+		"de": "Lass Autos fallen, kombiniere Raketen und versuche, dich selbst zu übernehmen, bevor das ganze Imperium an die Decke stößt.",
+		"pt-BR": "Solte carros, combine foguetes e tente adquirir a si mesmo antes que todo o império bata no teto.",
+		"ru": "Роняйте машины, соединяйте ракеты и постарайтесь поглотить самого себя, пока вся империя не упёрлась в потолок."
+	},
+	"added": "2026-12-15"
+}

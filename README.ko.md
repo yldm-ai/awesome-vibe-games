@@ -65,6 +65,7 @@ Vibe Arcade는 AI로 만든 게임의 오락실입니다. 주로 AI 모델에 �
 | [**Stonehenge Solstice**](https://vibe.wiz.games/games/stonehenge-solstice?lang=ko)<br>HTML 파일 하나에 담은 스톤헨지: 풀, 그림자, 하지 태양의 궤적. | [@MeltTheManual](https://x.com/MeltTheManual) | 퍼즐·장난감 | Claude Fable 5.2 | [플레이](https://meltthemanual.github.io/stonehenge-solstice/) · [게시물](https://x.com/i/status/2119926820963532984) |
 | [**Fortnite in Three.js**](https://vibe.wiz.games/games/fortnite-in-three-js?lang=ko)<br>Three.js로 만든 배틀로열 클론. | [@aabyzov](https://x.com/aabyzov) | 액션 | Claude Fable 5.2 | [플레이](https://anton-abyzov.github.io/fortnite-3js/) · [게시물](https://x.com/i/status/2120702690845933702) |
 | [**Vippi**](https://vibe.wiz.games/games/vippi?lang=ko)<br>빠른 아케이드 스타일 1인칭 슈터. | [@Shrit1401](https://x.com/Shrit1401) | 슈터 | Claude Fable 5.2 | [플레이](https://vippi.vercel.app/) · [게시물](https://x.com/i/status/2120060593763926314) |
+| [**Musk vs Musk**](https://vibe.wiz.games/games/musk-vs-musk?lang=ko)<br>자동차를 떨어뜨리고 로켓을 맞추며, 제국 전체가 천장에 부딪히기 전에 자기 자신을 인수해 보세요. | [@RiggedToday](https://x.com/RiggedToday) | 퍼즐·장난감 | OpenAI Codex + OpenAI ImageGen | [플레이](https://rigged.today/games/musk-vs-musk#play) · [게시물](https://x.com/i/status/2130852552988397670) |
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=ko)<br>인도네시아 군도의 문화와 시각적 정체성에서 영감을 받은 아케이드 스타일 게임. | [@abusofianid](https://x.com/abusofianid) | 탐험 | Gemini + ChatGPT | [소스](https://github.com/abusofianid/game-wave-rider-nusantara) · [게시물](https://x.com/i/status/2121088313658572857) |
 <!-- games:end -->
 
