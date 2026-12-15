@@ -66,6 +66,7 @@ Vibe Arcade 是 AI 游戏的街机厅：一份人工整理的浏览器游戏索�
 | [**Fortnite in Three.js**](https://vibe.wiz.games/games/fortnite-in-three-js?lang=zh-CN)<br>用 Three.js 复刻的大逃杀。 | [@aabyzov](https://x.com/aabyzov) | 动作 | Claude Fable 5.2 | [游玩](https://anton-abyzov.github.io/fortnite-3js/) · [原帖](https://x.com/i/status/2120702690845933702) |
 | [**Vippi**](https://vibe.wiz.games/games/vippi?lang=zh-CN)<br>快节奏街机风格第一人称射击。 | [@Shrit1401](https://x.com/Shrit1401) | 射击 | Claude Fable 5.2 | [游玩](https://vippi.vercel.app/) · [原帖](https://x.com/i/status/2120060593763926314) |
 | [**Musk vs Musk**](https://vibe.wiz.games/games/musk-vs-musk?lang=zh-CN)<br>投放汽车，匹配火箭，在整个帝国撞到天花板之前尝试收购你自己。 | [@RiggedToday](https://x.com/RiggedToday) | 解谜与玩具 | OpenAI Codex + OpenAI ImageGen | [游玩](https://rigged.today/games/musk-vs-musk#play) · [原帖](https://x.com/i/status/2130852552988397670) |
+| [**Train Your Replacement**](https://vibe.wiz.games/games/train-your-replacement?lang=zh-CN)<br>先教办公室机器人学会你的签名，然后在它签下你的辞职信之前，把一份加薪通知塞到它的笔下。 | [@RiggedToday](https://x.com/RiggedToday) | 剧情与模拟 | OpenAI Codex | [游玩](https://rigged.today/games/train-your-replacement#play) · [原帖](https://x.com/i/status/2132059346540609814) |
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=zh-CN)<br>受印度尼西亚群岛的文化与视觉风格启发的街机风格游戏。 | [@abusofianid](https://x.com/abusofianid) | 探索 | Gemini + ChatGPT | [源码](https://github.com/abusofianid/game-wave-rider-nusantara) · [原帖](https://x.com/i/status/2121088313658572857) |
 <!-- games:end -->
 

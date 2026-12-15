@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "train-your-replacement",
+	"name": "Train Your Replacement",
+	"creator": "RiggedToday",
+	"genre": "Story & sim",
+	"link": {
+		"type": "play",
+		"url": "https://rigged.today/games/train-your-replacement#play"
+	},
+	"post": "2132059346540609814",
+	"likes": 0,
+	"model": "OpenAI Codex",
+	"cover": "train-your-replacement.webp",
+	"summary": {
+		"en": "Teach the office bot your signature, then slide a pay raise under its pen before it signs your resignation.",
+		"zh-CN": "先教办公室机器人学会你的签名，然后在它签下你的辞职信之前，把一份加薪通知塞到它的笔下。",
+		"zh-TW": "先教辦公室機器人練會你的簽名，然後趁它簽下你的辭呈之前，把加薪通知悄悄塞到它的筆下。",
+		"ja": "オフィスのボットにあなたのサインを教えたら、辞表にサインされる前に、昇給通知をそのペンの下へすべり込ませよう。",
+		"ko": "사무실 봇에게 당신의 서명을 가르친 뒤, 사직서에 서명하기 전에 그 펜 밑으로 임금 인상 통지서를 슬쩍 밀어 넣으세요.",
+		"es": "Enseña al bot de la oficina tu firma y, antes de que firme tu carta de renuncia, desliza un aumento de sueldo bajo su pluma.",
+		"fr": "Apprenez à votre bot de bureau votre signature, puis glissez une augmentation de salaire sous son stylo avant qu'il ne signe votre démission.",
+		"de": "Bring dem Büro-Bot deine Unterschrift bei und schiebe ihm eine Gehaltserhöhung unter den Stift, bevor er deine Kündigung unterschreibt.",
+		"pt-BR": "Ensine o bot do escritório a copiar sua assinatura e, antes que ele assine seu pedido de demissão, deslize um aumento salarial sob a caneta dele.",
+		"ru": "Научите офисного бота вашей подписи, а затем подсуньте ему под ручку повышение зарплаты, прежде чем он подпишет ваше заявление об увольнении."
+	},
+	"added": "2026-12-15"
+}
