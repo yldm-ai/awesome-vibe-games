@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "chip-happens",
+	"name": "Chip Happens",
+	"creator": "RiggedToday",
+	"genre": "Action",
+	"link": {
+		"type": "play",
+		"url": "https://rigged.today/games/chip-happens#play"
+	},
+	"post": "2130886170234200548",
+	"likes": 0,
+	"model": "OpenAI Codex",
+	"cover": "chip-happens.webp",
+	"summary": {
+		"en": "Send GPUs to Shanghai and potato chips to the lounge until a potato starts doing math.",
+		"zh-CN": "把显卡寄往Shanghai、把薯片送进休息室，直到一颗土豆开始做起数学题。",
+		"zh-TW": "把顯示卡寄往Shanghai、把洋芋片送進休息室，直到一顆馬鈴薯開始做起數學題。",
+		"ja": "GPUをShanghaiへ送り、ポテトチップスをラウンジへ届けていると、やがてジャガイモが計算を始める。",
+		"ko": "GPU를 Shanghai로 보내고 감자칩을 라운지로 보내다 보면, 감자 한 알이 계산을 하기 시작한다.",
+		"es": "Envía GPUs a Shanghai y patatas fritas al salón hasta que una patata empieza a hacer cuentas.",
+		"fr": "Envoyez des GPU à Shanghai et des chips au salon, jusqu'à ce qu'une pomme de terre se mette à faire des calculs.",
+		"de": "Schick GPUs nach Shanghai und Chips in den Aufenthaltsraum, bis eine Kartoffel anfängt zu rechnen.",
+		"pt-BR": "Mande GPUs para Shanghai e batatas chips para a sala de descanso até que uma batata comece a fazer contas.",
+		"ru": "Отправляйте видеокарты в Shanghai, а чипсы в комнату отдыха, пока картофелина не начнёт решать примеры."
+	},
+	"added": "2026-12-16"
+}
