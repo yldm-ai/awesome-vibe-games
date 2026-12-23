@@ -1,0 +1,39 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "celery-leaf-lab",
+	"name": "Celery Leaf Lab",
+	"creator": "celery_org",
+	"genre": "Puzzle & toys",
+	"link": {
+		"type": "play",
+		"url": "https://celery-web.github.io/leaf-lab/grow.html?lang=en#beat=709"
+	},
+	"post": "2134018683349479686",
+	"likes": 0,
+	"model": "OpenAI Codex",
+	"cover": "celery-leaf-lab.webp",
+	"summary": {
+		"en": "18+ · Pick two cards and try to beat 709 speed with a Bronze Leaf. Free practice, no wallet or prizes. Live draws cost BNB.",
+		"zh-CN": "18+ · 从四张材料卡里挑两张，试试能不能让青铜叶子的速度超过 709。免费练习，无需钱包，无奖品。正式抽卡另付 BNB。",
+		"zh-TW": "18+ · 四張卡裡挑哪兩張，才能讓青銅葉子的速度超過 709？免費練習，不必連錢包，沒有獎品。正式抽卡另付 BNB。",
+		"ja": "18歳以上 · 4枚のうちどの2枚を選べば、ブロンズの葉の速さが709を超える？ 練習は無料。ウォレット不要、賞品なし。本番の抽選にはBNBが必要。",
+		"ko": "18세 이상 · 카드 네 장 중 어떤 두 장으로 훈련해야 청동 잎의 속도가 709를 넘을까? 무료 연습에는 지갑이 필요 없고 보상도 없습니다. 실제 카드 뽑기에는 BNB가 듭니다.",
+		"es": "18+ · ¿Con qué dos cartas superará la Hoja de Bronce los 709 de velocidad? Práctica gratis sin billetera ni premios. Los sorteos en la red cuestan BNB.",
+		"fr": "18+ · Quelles cartes peuvent porter la Feuille de bronze au-delà de 709 en vitesse ? Essai gratuit sans portefeuille ni gain. Tirages sur la chaîne en BNB.",
+		"de": "Ab 18 · Mit welchen zwei Karten schafft das Bronzeblatt mehr als 709 Tempo? Kostenlos üben, ohne Wallet oder Preise. Live-Ziehungen kosten BNB.",
+		"pt-BR": "18+ · Que duas cartas podem levar a Folha de Bronze a passar de 709 de velocidade? Treino grátis, sem carteira ou prêmios. O sorteio na rede custa BNB.",
+		"ru": "18+ · С какими двумя картами бронзовый лист наберёт скорость выше 709? Тренировка бесплатная, без кошелька и призов. За карты в основной игре платят в BNB."
+	},
+	"pitch": {
+		"en": "Pick two of four training cards. Check their quality and tier, then try one upgrade from 594 speed. A tie at 709 falls short. The puzzle is free. Separate on-chain draws are optional, random and nonrefundable once accepted. Keeper and gas fees apply even when the card price is waived.",
+		"zh-CN": "先看品质和阶级，从四张材料卡里挑两张，让速度 594 的叶子升阶一次。平手不算赢。整局练习免费。另有可选的链上抽卡，结果随机，受理后不退款。即使免卡价，也需用 BNB 支付 Keeper 和网络费用。",
+		"zh-TW": "先看品質和階級，從四張材料卡裡選兩張，讓速度 594 的葉子升階一次。平手不算贏。整局練習免費。另有可選的鏈上抽卡，結果隨機，受理後不退款。即使免卡價，也要用 BNB 支付 Keeper 和網路費用。",
+		"ja": "速さ594の葉を1回だけ強化します。素材は4枚の中から品質とティアが合う2枚を選びます。709では引き分け。練習は無料です。別のオンチェーン抽選は任意で、結果はランダムです。受付後の返金はありません。カード代が免除されてもKeeperとガスの費用がかかります。",
+		"ko": "속도 594에서 한 번만 강화할 수 있습니다. 재료 네 장 중 품질과 등급이 맞는 두 장을 고르세요. 709는 무승부입니다. 연습은 무료입니다. 별도로 선택할 수 있는 온체인 뽑기는 결과가 무작위이며 접수 후 환불되지 않습니다. 카드 가격이 면제되어도 Keeper 수수료와 가스비가 듭니다.",
+		"es": "Elige dos de las cuatro cartas por su calidad y nivel. Tienes un intento y partes de 594 de velocidad. Empatar a 709 no basta. La práctica es gratis. Los sorteos en la cadena son opcionales y aleatorios. Una vez aceptados, no se reembolsan. Aunque la carta sea gratis, hay costes de Keeper y gas.",
+		"fr": "Choisissez deux cartes sur quatre selon leur qualité et leur palier. Vous partez de 594 et vous avez un essai. Il faut dépasser 709. L’entraînement est gratuit. Les tirages sur la chaîne sont facultatifs et aléatoires. Aucun remboursement après acceptation. Les frais de Keeper et de réseau restent dus même si la carte est offerte.",
+		"de": "Wähle aus vier Karten zwei mit passender Qualität und Stufe. Du startest bei 594 und hast einen Versuch. 709 reicht noch nicht. Das Training ist kostenlos. Separate Ziehungen auf der Blockchain sind freiwillig und zufällig. Nach Annahme gibt es keine Erstattung. Keeper- und Gasgebühren fallen auch an, wenn der Kartenpreis entfällt.",
+		"pt-BR": "Escolha duas das quatro cartas pela qualidade e pelo nível. Você começa com 594 de velocidade e tem uma tentativa. Empatar em 709 não basta. O treino é grátis. Os sorteios na rede são opcionais e aleatórios. Não há reembolso após a aceitação. Mesmo com isenção do preço da carta, há taxas de Keeper e de gás.",
+		"ru": "Выберите из четырёх карт две подходящие по качеству и уровню. Начальная скорость — 594, попытка одна. Ровно 709 для победы мало. Тренировка бесплатная. Отдельный розыгрыш в блокчейне добровольный, результат случайный. После принятия заявки возврата нет. Даже за бесплатную карту нужно оплатить услуги Keeper и комиссию сети."
+	}
+}
