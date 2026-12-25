@@ -52,9 +52,11 @@ const squash = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 // A model name as the site lists it: the spelling of a model already listed when it is the same name written differently ("claude fable 5.2"), else the makers' spellings, with several models joined by " + " ("Gemini and chat gpt" becomes "Gemini + ChatGPT").
 export function normalizeModel(text, known) {
 	const line = text.trim().replace(/\s+/g, ' ');
-	const same = known.find((k) => squash(k) === squash(line));
+	// What follows a dash is a remark about how the model was used, not part of its name.
+	const named = line.replace(/ [—–-] .*$/, '');
+	const same = known.find((k) => squash(k) === squash(named));
 	if (same) return same;
-	let name = line;
+	let name = named;
 	for (const [pattern, spelling] of NAMES) name = name.replace(pattern, spelling);
 	name = name.replace(/\s*(?:\+|&|,|\band\b|\bwith\b|\/)\s*/gi, ' + ').replace(/^\s*\+\s*|\s*\+\s*$/g, '');
 	return known.find((k) => squash(k) === squash(name)) ?? name;

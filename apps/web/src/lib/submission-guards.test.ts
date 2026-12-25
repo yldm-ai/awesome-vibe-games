@@ -32,6 +32,12 @@ describe('model names', () => {
 		expect(normalizeModel('deepseek, qwen & grok', known)).toBe('DeepSeek + Qwen + Grok');
 		expect(normalizeModel('Some New Model 1', known)).toBe('Some New Model 1');
 	});
+
+	it('leaves out a remark after a dash, and keeps a hyphen inside a name', () => {
+		expect(normalizeModel('WorkBuddy — code written with AI under my direction, tested by me', known)).toBe('WorkBuddy');
+		expect(normalizeModel('claude fable 5.2 - one prompt', known)).toBe('Claude Fable 5.2');
+		expect(normalizeModel('gpt-6.2', known)).toBe('GPT-6.2');
+	});
 });
 
 describe('the translation and the look at the text', () => {
