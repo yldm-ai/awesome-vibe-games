@@ -74,6 +74,7 @@ Vibe Arcade は AI でつくったゲームのアーケードです。主に AI 
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=ja)<br>インドネシア群島の文化とビジュアルアイデンティティからインスピレーションを得た、アーケード風のゲーム。 | [@abusofianid](https://x.com/abusofianid) | 探索 | Gemini + ChatGPT | [ソース](https://github.com/abusofianid/game-wave-rider-nusantara) · [投稿](https://x.com/i/status/2121088313658572857) |
 | [**Word Ladder Game**](https://vibe.wiz.games/games/word-ladder-game?lang=ja)<br>毎日更新のルイス・キャロル式ワードラダーパズルと、79,648語を収録したENABLE2Kワードチェーンパズル。触感のある立体タイルとBFSによる最短経路ソルバーを備えています。 | [@playcraftlabhq](https://x.com/playcraftlabhq) | パズル・おもちゃ | Claude Opus + GPT | [プレイ](https://getwordladder.com/) · [投稿](https://x.com/i/status/2132495377740038492) |
 | [**WordJump**](https://vibe.wiz.games/games/wordjump?lang=ja)<br>無料の毎日ワードラダー：一度に一文字ずつ変えて、できるだけ少ない手数で開始単語から目標単語へ登っていこう。 | [@mon_YST](https://x.com/mon_YST) | パズル・おもちゃ | WorkBuddy (AI coding agent) — code written + AI under my direction + reviewed + tested by me | [プレイ](https://wordjump.fun/) · [投稿](https://x.com/i/status/2135930664071643315) |
+| [**Yohon: Bound Souls**](https://vibe.wiz.games/games/yohon-bound-souls?lang=ja)<br>《Yohon: Bound Souls》は、ブラウザで遊べるカジュアルな武侠オンラインRPG。堕ちた精霊を使い魔として従え、14の流派、210体の使い魔、4人パーティ、プレイヤー市場を備えています。 | [@ugiomin31](https://x.com/ugiomin31) | アクション | Claude | [プレイ](https://ugiomin31-ops.itch.io/gangho-hero-mockup) · [投稿](https://x.com/i/status/2131253723129401686) |
 <!-- games:end -->
 
 ## 掲載の基準

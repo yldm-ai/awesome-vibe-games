@@ -74,6 +74,7 @@ Vibe Arcade 是 AI 遊戲的街機廳：一份人工整理的瀏覽器遊戲索�
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=zh-TW)<br>受印尼群島的文化與視覺風格啟發的街機風格遊戲。 | [@abusofianid](https://x.com/abusofianid) | 探索 | Gemini + ChatGPT | [原始碼](https://github.com/abusofianid/game-wave-rider-nusantara) · [原文](https://x.com/i/status/2121088313658572857) |
 | [**Word Ladder Game**](https://vibe.wiz.games/games/word-ladder-game?lang=zh-TW)<br>每日路易斯·卡洛爾單詞階梯謎題，以及包含79,648個單字的ENABLE2K單字鏈謎題，配有有觸感的3D方塊和BFS最短路徑求解器。 | [@playcraftlabhq](https://x.com/playcraftlabhq) | 解謎與玩具 | Claude Opus + GPT | [遊玩](https://getwordladder.com/) · [原文](https://x.com/i/status/2132495377740038492) |
 | [**WordJump**](https://vibe.wiz.games/games/wordjump?lang=zh-TW)<br>免費的每日單字階梯：每次只改變一個字母，以盡可能少的步數，從起始單字一路變到目標單字。 | [@mon_YST](https://x.com/mon_YST) | 解謎與玩具 | WorkBuddy (AI coding agent) — code written + AI under my direction + reviewed + tested by me | [遊玩](https://wordjump.fun/) · [原文](https://x.com/i/status/2135930664071643315) |
+| [**Yohon: Bound Souls**](https://vibe.wiz.games/games/yohon-bound-souls?lang=zh-TW)<br>《Yohon: Bound Souls》是一款瀏覽器中的休閒武俠網路角色扮演遊戲：將墮落的靈魂收服為伙伴，共有14個門派、210個伙伴，支援四人組隊與玩家市集。 | [@ugiomin31](https://x.com/ugiomin31) | 動作 | Claude | [遊玩](https://ugiomin31-ops.itch.io/gangho-hero-mockup) · [原文](https://x.com/i/status/2131253723129401686) |
 <!-- games:end -->
 
 ## 收錄標準
