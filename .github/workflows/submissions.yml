@@ -107,7 +107,8 @@ jobs:
             gh pr create --head "$BRANCH" --base "$GITHUB_REF_NAME" --title "feat: add $NAME" --body-file "$RUNNER_TEMP/pr.md"
           fi
           .github/scripts/merge-when-green.sh "$BRANCH"
-          gh issue comment "$ISSUE" --body "Listed: https://vibe.wiz.games/games/$SLUG (live once the deploy finishes, in a few minutes). Thanks!"
+          # The "Closes" in the pull request does not close the issue when the workflow's token merges it.
+          gh issue close "$ISSUE" --reason completed --comment "Listed: https://vibe.wiz.games/games/$SLUG (live once the deploy finishes, in a few minutes). Thanks!"
         env:
           SLUG: ${{ steps.draft.outputs.slug }}
           NAME: ${{ steps.draft.outputs.name }}
