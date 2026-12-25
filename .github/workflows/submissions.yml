@@ -1,6 +1,6 @@
 name: Submissions
 
-# Lists a game submitted through the "Submit a game" issue form, with no one in the loop. When such an issue is opened or edited, the bot reads its answers and checks them against X and the game's link (.github/scripts/draft-submission.mjs); if anything is wrong it says what on the issue, and an edit tries again. Otherwise it writes the game file, fetches the cover, the clip and the creator's avatar from the post, runs typecheck and the tests, opens a pull request that closes the issue, merges it and deploys the site (.github/scripts/merge-when-green.sh). The summary is in English; the other languages show it until they are translated.
+# Lists a game submitted through the "Submit a game" issue form, with no one in the loop. An issue opened with the form's text but not through the form has no label (GitHub gives it only to what the form itself opens), so the form's own heading counts too. When such an issue is opened or edited, the bot reads its answers and checks them against X and the game's link (.github/scripts/draft-submission.mjs); if anything is wrong it says what on the issue, and an edit tries again. Otherwise it writes the game file, fetches the cover, the clip and the creator's avatar from the post, runs typecheck and the tests, opens a pull request that closes the issue, merges it and deploys the site (.github/scripts/merge-when-green.sh). The summary is in English; the other languages show it until they are translated.
 on:
   issues:
     types: [opened, edited, reopened]
@@ -31,7 +31,7 @@ env:
 
 jobs:
   list:
-    if: github.event_name == 'workflow_dispatch' || (github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'submission'))
+    if: github.event_name == 'workflow_dispatch' || (github.event.issue.state == 'open' && (contains(github.event.issue.labels.*.name, 'submission') || contains(github.event.issue.body, '### X post URL')))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -41,6 +41,8 @@ jobs:
         with:
           node-version: 24
           cache: pnpm
+      # The label is what the limit on open submissions counts, and an issue that did not come through the form lacks it.
+      - run: gh issue edit "$ISSUE" --add-label submission
       # The issue's text reaches the script through the environment or a file, never through the shell.
       - if: github.event_name == 'workflow_dispatch'
         run: gh issue view "$ISSUE" --json body --jq .body > "$RUNNER_TEMP/issue.md"

@@ -2,7 +2,7 @@
 //
 //     cd apps/web && node scripts/fetch-media.ts [--force] [slug...]
 //
-// Without slugs it walks every game in packages/catalog/data/games. A clip already listed in media.json and an avatar already on disk are kept unless --force is given. The post is read from X's syndication endpoint (the one embedded posts use). A post without a video simply gets no clip, and the card shows its cover alone; nothing is faked. Clips are cut with ffmpeg, which must be on the PATH, and uploaded with wrangler, which needs a Cloudflare login or CLOUDFLARE_API_TOKEN. Commit what the script writes.
+// Without slugs it walks every game in packages/catalog/data/games. A clip already listed in media.json and an avatar already on disk are kept unless --force is given. The post is read from X's syndication endpoint (the one embedded posts use), then from fxtwitter if that gave nothing. A post without a video simply gets no clip, and the card shows its cover alone; nothing is faked. Clips are cut with ffmpeg, which must be on the PATH, and uploaded with wrangler, which needs a Cloudflare login or CLOUDFLARE_API_TOKEN. Commit what the script writes.
 
 import { execFile } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -61,18 +61,42 @@ const token = (id: string) => ((Number(id) / 1e15) * Math.PI).toString(36).repla
 // A rendition's height, read from the WIDTHxHEIGHT part of its URL.
 const heightOf = (url: string) => Number(url.match(/\/(\d+)x(\d+)\//)?.[2] ?? 0);
 
-async function readPost(id: string): Promise<Post | string> {
-	const res = await get(`https://cdn.syndication.twimg.com/tweet-result?id=${id}&token=${token(id)}&lang=en`);
-	if (res.status === 404) return 'post not found';
-	if (!res.ok) return `HTTP ${res.status}`;
-	const post = await res.json();
-	if (post.__typename !== 'Tweet') return post.__typename ?? 'no post';
-	const info = (post.mediaDetails as { video_info?: { duration_millis?: number; variants: { content_type: string; url: string }[] } }[] | undefined)?.find((m) => m.video_info)?.video_info;
-	const variants = (info?.variants ?? [])
+interface Rendition {
+	content_type: string;
+	url: string;
+}
+
+const mp4s = (all: Rendition[]): Variant[] =>
+	all
 		.filter((v) => v.content_type === 'video/mp4')
 		.map((v) => ({ url: v.url, height: heightOf(v.url) }))
 		.sort((a, b) => a.height - b.height);
-	return { variants, seconds: (info?.duration_millis ?? 0) / 1000, avatar: post.user?.profile_image_url_https, author: post.user?.screen_name };
+
+async function fromSyndication(id: string): Promise<Post | string> {
+	const res = await get(`https://cdn.syndication.twimg.com/tweet-result?id=${id}&token=${token(id)}&lang=en`);
+	if (res.status === 404) return 'syndication: not found';
+	if (!res.ok) return `syndication: HTTP ${res.status}`;
+	const post = await res.json();
+	if (post.__typename !== 'Tweet') return `syndication: ${post.__typename ?? 'no post'}`;
+	const info = (post.mediaDetails as { video_info?: { duration_millis?: number; variants: Rendition[] } }[] | undefined)?.find((m) => m.video_info)?.video_info;
+	return { variants: mp4s(info?.variants ?? []), seconds: (info?.duration_millis ?? 0) / 1000, avatar: post.user?.profile_image_url_https, author: post.user?.screen_name };
+}
+
+async function fromFxtwitter(id: string): Promise<Post | string> {
+	const res = await get(`https://api.fxtwitter.com/status/${id}`);
+	if (res.status === 404) return 'fxtwitter: not found';
+	if (!res.ok) return `fxtwitter: HTTP ${res.status}`;
+	const { tweet } = await res.json();
+	if (!tweet) return 'fxtwitter: no post';
+	const video = (tweet.media?.videos as { duration?: number; variants?: Rendition[] }[] | undefined)?.[0];
+	return { variants: mp4s(video?.variants ?? []), seconds: video?.duration ?? 0, avatar: tweet.author?.avatar_url, author: tweet.author?.screen_name };
+}
+
+async function readPost(id: string): Promise<Post | string> {
+	const first = await fromSyndication(id);
+	if (typeof first !== 'string') return first;
+	const second = await fromFxtwitter(id);
+	return typeof second === 'string' ? `${first}; ${second}` : second;
 }
 
 // The smallest rendition at least as tall as the clip, or the largest there is.
