@@ -1,6 +1,6 @@
 name: Submissions
 
-# Lists a game submitted through the "Submit a game" issue form, with no one in the loop. When such an issue is opened or edited, the bot reads its answers and checks them against X and the game's link (.github/scripts/draft-submission.mjs); if anything is wrong it says what on the issue, and an edit tries again. Otherwise it writes the game file, fetches the cover, the clip and the creator's avatar from the post, runs the same checks as CI, opens a pull request that closes the issue, merges it once CI passes and deploys the site (.github/scripts/merge-when-green.sh). The summary is in English; the other languages show it until they are translated.
+# Lists a game submitted through the "Submit a game" issue form, with no one in the loop. When such an issue is opened or edited, the bot reads its answers and checks them against X and the game's link (.github/scripts/draft-submission.mjs); if anything is wrong it says what on the issue, and an edit tries again. Otherwise it writes the game file, fetches the cover, the clip and the creator's avatar from the post, runs typecheck and the tests, opens a pull request that closes the issue, merges it and deploys the site (.github/scripts/merge-when-green.sh). The summary is in English; the other languages show it until they are translated.
 on:
   issues:
     types: [opened, edited, reopened]
@@ -94,7 +94,7 @@ jobs:
             echo
             echo "Adds **$NAME** from #$ISSUE. Closes #$ISSUE."
             echo
-            echo "Written by the submissions workflow from the issue's answers, after checking the submitter, that the post is the creator's and the link answers; the cover, clip and avatar come from the post. It merges itself once CI passes."
+            echo "Written by the submissions workflow from the issue's answers, after checking the submitter, that the post is the creator's and the link answers; the cover, clip and avatar come from the post. Typecheck and tests passed on it before this was opened; it merges itself."
             if [ "$TRANSLATED" = yes ]; then echo; echo "The summary was translated into the other nine languages by $MODEL_NAME."; else echo; echo "The summary is in English only; the other languages show it until it is translated."; fi
             echo
             echo "## Screenshots"
