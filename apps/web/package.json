@@ -20,25 +20,25 @@
 		"readme": "node scripts/readme-games.ts"
 	},
 	"dependencies": {
-		"@tanstack/react-router": "^1.170.46",
-		"@tanstack/react-start": "^1.170.0",
+		"@tanstack/react-router": "^1.171.0",
+		"@tanstack/react-start": "^1.170.1",
 		"@vibe-arcade/catalog": "workspace:*",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "^1.70.2",
+		"@cloudflare/vite-plugin": "^1.72.3",
 		"@tailwindcss/vite": "^4.3.5",
-		"@types/node": "^24.19.4",
-		"@types/react": "^19.3.3",
-		"@vitejs/plugin-react": "^6.3.0",
+		"@types/node": "^24.19.5",
+		"@types/react": "^19.3.4",
+		"@vitejs/plugin-react": "^6.3.1",
 		"satori": "^0.19.3",
 		"sharp": "^0.34.5",
 		"tailwindcss": "^4.3.5",
-		"typescript": "^7.0.2",
-		"vite": "^8.4.0",
+		"typescript": "^7.1.2",
+		"vite": "^8.4.4",
 		"vitest": "^4.1.12",
-		"wrangler": "^4.169.1"
+		"wrangler": "^4.176.0"
 	},
 	"engines": {
 		"node": ">=24.0.0"

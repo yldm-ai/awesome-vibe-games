@@ -29,7 +29,7 @@ Vibe Arcade は AI でつくったゲームのアーケードです。主に AI 
 | --- | --- | --- | --- | --- |
 | [**Starry Night Rider**](https://vibe.wiz.games/games/starry-night-rider?lang=ja)<br>ゴッホと一緒に彼の「星月夜」の中を駆け抜ける。 | [@ebbyamir](https://x.com/ebbyamir) | 探索 | Claude Fable 5.2 | [プレイ](https://starrynightrider.com) · [投稿](https://x.com/i/status/2120284261089673376) |
 | [**Saltline**](https://vibe.wiz.games/games/saltline?lang=ja)<br>ワンショットで作られたFPS。モデル・音・テクスチャはすべてコード生成、人の手直しなし。 | [@felixrieseberg](https://x.com/felixrieseberg) | シューター | Claude Fable 5.2 | [プレイ](https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp) · [投稿](https://x.com/i/status/2119925633564463609) |
-| [**What the Water Keeps**](https://vibe.wiz.games/games/what-the-water-keeps?lang=ja)<br>8つの夢のような世界をめぐる、穏やかなボートの旅。 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 探索 | Claude Fable 5.2 | [見る](https://x.com/i/status/2119868968307695818) |
+| [**What the Water Keeps**](https://vibe.wiz.games/games/what-the-water-keeps?lang=ja)<br>8つの夢のような世界をめぐる、穏やかなボートの旅。 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 探索 | Claude Fable 5.2 | [プレイ](https://what-the-water-keeps.vercel.app/) · [投稿](https://x.com/i/status/2119868968307695818) |
 | [**Mirror Earth**](https://vibe.wiz.games/games/mirror-earth?lang=ja)<br>地球まるごと破壊できるゲーム世界。天気は現実の地球と連動。 | [@mattshumer_](https://x.com/mattshumer_) | サンドボックス | Claude Fable 5.2 | [プレイ](https://www.spawn.co/@mattshumer/earth) · [投稿](https://x.com/i/status/2119877065701036047) |
 | [**Portals: Endless Worlds**](https://vibe.wiz.games/games/portals-endless-worlds?lang=ja)<br>ポータルでつながる450以上のコードだけの3D世界。25,000のエージェントが構築。 | [@emollick](https://x.com/emollick) | 探索 | Claude Fable 5.2 | [プレイ](https://portals-endless-worlds.netlify.app/) · [投稿](https://x.com/i/status/2119918307457577163) |
 | [**Evensong**](https://vibe.wiz.games/games/evensong?lang=ja)<br>ブラウザで遊べるダークファンタジーのボス戦。 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | アクション | Claude Fable 5.2 | [見る](https://x.com/i/status/2120238844754923874) |
@@ -58,15 +58,24 @@ Vibe Arcade は AI でつくったゲームのアーケードです。主に AI 
 | [**Dead Headway**](https://vibe.wiz.games/games/dead-headway?lang=ja)<br>スピードラン向けの短いゲーム。 | [@AugustCastilIo](https://x.com/AugustCastilIo) | アクション | Claude Fable 5.2 | [プレイ](https://dead-headway.vercel.app) · [投稿](https://x.com/i/status/2120628693420904489) |
 | [**Silicon Seduction**](https://vibe.wiz.games/games/silicon-seduction?lang=ja)<br>誘惑されずに脱出せよ。 | [@ZryMiller](https://x.com/ZryMiller) | ストーリー・シム | Claude Fable 5.2 | [プレイ](https://silicon-seduction.vercel.app/) · [投稿](https://x.com/i/status/2119918766691954691) |
 | [**Reef Dive**](https://vibe.wiz.games/games/reef-dive?lang=ja)<br>銛で魚を突き、サメをかわし、潜水艇で水深140mのブルーホールへ。 | [@boona11](https://x.com/boona11) | 探索 | Claude Fable 5.2 | [プレイ](https://wavedash.com/games/reef-dive) · [投稿](https://x.com/i/status/2120482516733702472) |
-| [**Bayhaven**](https://vibe.wiz.games/games/bayhaven?lang=ja)<br>全長3.2kmの海岸線をドライブ＆ドリフト。市バスから跳ねるローライダーまで14台。 | [@FablestarGames](https://x.com/FablestarGames) | サンドボックス | Claude Fable 5.2 | [見る](https://x.com/i/status/2120641504951603394) |
 | [**Roost**](https://vibe.wiz.games/games/roost?lang=ja)<br>AIライバル、ニトロ、ハンドル視点のダートバイクレース。 | [@tejas3732](https://x.com/tejas3732) | レース | Claude Fable 5.2 | [プレイ](https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK) · [投稿](https://x.com/i/status/2120091513657139549) |
 | [**Tria Prima**](https://vibe.wiz.games/games/tria-prima?lang=ja)<br>ダークファンタジーの錬金術。オープンワールドの島で5つのミッション。 | [@winchxyz](https://x.com/winchxyz) | ストーリー・シム | Claude Fable 5.2 | [プレイ](https://winchxyz.github.io/tria-prima/) · [投稿](https://x.com/i/status/2120078399482020160) |
+| [**Bayhaven**](https://vibe.wiz.games/games/bayhaven?lang=ja)<br>全長3.2kmの海岸線をドライブ＆ドリフト。市バスから跳ねるローライダーまで14台。 | [@FablestarGames](https://x.com/FablestarGames) | サンドボックス | Claude Fable 5.2 | [見る](https://x.com/i/status/2120641504951603394) |
 | [**Courtyard Kings**](https://vibe.wiz.games/games/courtyard-kings?lang=ja)<br>39のボイスと効果音を備えた4キャラ格闘ゲーム。 | [@promodenstudio](https://x.com/promodenstudio) | アクション | Claude Fable 5.2 | [プレイ](https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo) · [投稿](https://x.com/i/status/2120085977079107788) |
 | [**Stonehenge Solstice**](https://vibe.wiz.games/games/stonehenge-solstice?lang=ja)<br>HTML1枚のストーンヘンジ。草、影、夏至の太陽の軌道。 | [@MeltTheManual](https://x.com/MeltTheManual) | パズル・おもちゃ | Claude Fable 5.2 | [プレイ](https://meltthemanual.github.io/stonehenge-solstice/) · [投稿](https://x.com/i/status/2119926820963532984) |
 | [**Fortnite in Three.js**](https://vibe.wiz.games/games/fortnite-in-three-js?lang=ja)<br>Three.jsで作ったバトロワのクローン。 | [@aabyzov](https://x.com/aabyzov) | アクション | Claude Fable 5.2 | [プレイ](https://anton-abyzov.github.io/fortnite-3js/) · [投稿](https://x.com/i/status/2120702690845933702) |
 | [**Vippi**](https://vibe.wiz.games/games/vippi?lang=ja)<br>テンポの速いアーケード風FPS。 | [@Shrit1401](https://x.com/Shrit1401) | シューター | Claude Fable 5.2 | [プレイ](https://vippi.vercel.app/) · [投稿](https://x.com/i/status/2120060593763926314) |
+| [**Big Beautiful Ballroom**](https://vibe.wiz.games/games/big-beautiful-ballroom?lang=ja)<br>Trumpと献金者を同じ写真に収め、一般市民は締め出そう。 | [@RiggedToday](https://x.com/RiggedToday) | アクション | OpenAI Codex | [プレイ](https://rigged.today/games/big-beautiful-ballroom#play) · [投稿](https://x.com/i/status/2131172698332217504) |
+| [**Chip Happens**](https://vibe.wiz.games/games/chip-happens?lang=ja)<br>GPUをShanghaiへ送り、ポテトチップスをラウンジへ届けていると、やがてジャガイモが計算を始める。 | [@RiggedToday](https://x.com/RiggedToday) | アクション | OpenAI Codex | [プレイ](https://rigged.today/games/chip-happens#play) · [投稿](https://x.com/i/status/2130886170234200548) |
+| [**Guess The Animal**](https://vibe.wiz.games/games/guess-the-animal?lang=ja)<br>365種と163の野外録音を収録した、毎日の動物分類系統樹と実際の野生動物・鳥の鳴き声を当てるブラウザ無料ゲーム。 | [@playcraftlabhq](https://x.com/playcraftlabhq) | パズル・おもちゃ | Gemini + Codex | [プレイ](https://guesstheanimalgame.com/) · [投稿](https://x.com/i/status/2128345625024668002) |
 | [**Lemur Blocks**](https://vibe.wiz.games/games/lemur-blocks?lang=ja)<br>キツネザルと一緒に、33のピクセルアートのゾーンを越えて森から山頂へ登る。 | [@jakalijey1](https://x.com/jakalijey1) | アクション | Claude Fable 5.2 | [プレイ](https://lemurblocks.heylogram.com) · [投稿](https://x.com/i/status/2128199127779492197) |
+| [**Musk vs Musk**](https://vibe.wiz.games/games/musk-vs-musk?lang=ja)<br>車を落とし、ロケットをマッチさせて、帝国全体が天井にぶつかる前に自分自身を買収しよう。 | [@RiggedToday](https://x.com/RiggedToday) | パズル・おもちゃ | OpenAI Codex + OpenAI ImageGen | [プレイ](https://rigged.today/games/musk-vs-musk#play) · [投稿](https://x.com/i/status/2130852552988397670) |
+| [**Play Size Comparison**](https://vibe.wiz.games/games/play-size-comparison?lang=ja)<br>3D の実世界スケールとフェルミ推定を楽しむブラウザゲーム。正積図法（LAEA）による国の面積比較も含み、269 の校正済みオブジェクトと国を収録。 | [@playcraftlabhq](https://x.com/playcraftlabhq) | パズル・おもちゃ | Gemini + Codex | [プレイ](https://playsizecomparison.com/) · [投稿](https://x.com/i/status/2128346787660595275) |
+| [**Train Your Replacement**](https://vibe.wiz.games/games/train-your-replacement?lang=ja)<br>オフィスのボットにあなたのサインを教えたら、辞表にサインされる前に、昇給通知をそのペンの下へすべり込ませよう。 | [@RiggedToday](https://x.com/RiggedToday) | ストーリー・シム | OpenAI Codex | [プレイ](https://rigged.today/games/train-your-replacement#play) · [投稿](https://x.com/i/status/2132059346540609814) |
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=ja)<br>インドネシア群島の文化とビジュアルアイデンティティからインスピレーションを得た、アーケード風のゲーム。 | [@abusofianid](https://x.com/abusofianid) | 探索 | Gemini + ChatGPT | [ソース](https://github.com/abusofianid/game-wave-rider-nusantara) · [投稿](https://x.com/i/status/2121088313658572857) |
+| [**Word Ladder Game**](https://vibe.wiz.games/games/word-ladder-game?lang=ja)<br>毎日更新のルイス・キャロル式ワードラダーパズルと、79,648語を収録したENABLE2Kワードチェーンパズル。触感のある立体タイルとBFSによる最短経路ソルバーを備えています。 | [@playcraftlabhq](https://x.com/playcraftlabhq) | パズル・おもちゃ | Claude Opus + GPT | [プレイ](https://getwordladder.com/) · [投稿](https://x.com/i/status/2132495377740038492) |
+| [**WordJump**](https://vibe.wiz.games/games/wordjump?lang=ja)<br>無料の毎日ワードラダー：一度に一文字ずつ変えて、できるだけ少ない手数で開始単語から目標単語へ登っていこう。 | [@mon_YST](https://x.com/mon_YST) | パズル・おもちゃ | WorkBuddy (AI coding agent) — code written + AI under my direction + reviewed + tested by me | [プレイ](https://wordjump.fun/) · [投稿](https://x.com/i/status/2135930664071643315) |
+| [**Yohon: Bound Souls**](https://vibe.wiz.games/games/yohon-bound-souls?lang=ja)<br>《Yohon: Bound Souls》は、ブラウザで遊べるカジュアルな武侠オンラインRPG。堕ちた精霊を使い魔として従え、14の流派、210体の使い魔、4人パーティ、プレイヤー市場を備えています。 | [@ugiomin31](https://x.com/ugiomin31) | アクション | Claude | [プレイ](https://ugiomin31-ops.itch.io/gangho-hero-mockup) · [投稿](https://x.com/i/status/2131253723129401686) |
 <!-- games:end -->
 
 ## 掲載の基準
@@ -84,7 +93,7 @@ Vibe Arcade は AI でつくったゲームのアーケードです。主に AI 
 - [Submit a game](https://github.com/yldm-tech/awesome-vibe-games/issues/new?template=submit-game.yml) の issue フォームを開いてください。ゲーム名、作者の X ハンドル、投稿、リンク、ジャンル、モデル、英語での一行説明を入力します。作者本人でなくてもかまいません。
 - または、遊べるリンクを付けてゲームを X に投稿し、[@suzukaze_haduki](https://x.com/suzukaze_haduki) をタグ付けしてください。
 
-[投稿ワークフロー](.github/workflows/submissions.yml)が、人の手を介さず数分でゲームを掲載します。投稿が存在し作者本人のものか、プレイ用またはソースのリンクが応答するか、まだ掲載されていないかを確かめたうえで、投稿からカバー、クリップ、作者のアバターを取り、issue を閉じるプルリクエストを開き、CI が通ればマージしてサイトをデプロイします。問題があれば issue にその旨を書き込み、issue を編集すると再試行します。概要はまず英語で載り、翻訳されるまで他の言語でも英語が表示されます。ゲームのファイルを自分で追加する pull request も歓迎します。作成から 7 日未満の GitHub アカウント、すでに 3 件の投稿が保留中の投稿者、[ブロックリスト](.github/submission-blocklist.txt)に載っている人は自動では掲載されません。リポジトリにモデル API のキー（`EVERYAPI_API_KEY`）が設定されていれば、ボットは概要をほかの 9 言語に翻訳し、明らかなスパムや悪質な投稿を断ります。
+[投稿ワークフロー](.github/workflows/submissions.yml)が、人の手を介さず数分でゲームを掲載します。投稿が存在し作者本人のものか、プレイ用またはソースのリンクが応答するか、まだ掲載されていないかを確かめたうえで、投稿からカバー、クリップ、作者のアバターを取り、issue を閉じるプルリクエストを開き、マージしてサイトをデプロイします。問題があれば issue にその旨を書き込み、issue を編集すると再試行します。概要はまず英語で載り、翻訳されるまで他の言語でも英語が表示されます。ゲームのファイルを自分で追加する pull request も歓迎します。作成から 7 日未満の GitHub アカウント、すでに 3 件の投稿が保留中の投稿者、[ブロックリスト](.github/submission-blocklist.txt)に載っている人は自動では掲載されません。リポジトリにモデル API のキー（`EVERYAPI_API_KEY`）が設定されていれば、ボットは概要をほかの 9 言語に翻訳し、明らかなスパムや悪質な投稿を断ります。
 
 ## ゲームファイルの形式
 
@@ -189,13 +198,13 @@ packages/catalog/          @vibe-arcade/catalog：データと、そこから導
 .github/
   ISSUE_TEMPLATE/          Submit a game フォーム
   workflows/ci.yml         すべての pull request と main で型チェック、テスト、ビルド
-  workflows/deploy.yml     main で CI が通ったら Cloudflare Workers にデプロイ
+  workflows/deploy.yml     main へのプッシュごとに Cloudflare Workers にデプロイ
   workflows/links.yml      全ゲームのリンクを毎日チェックし、切れたままのゲームをマークするプルリクエストを出す
   workflows/uptime.yml     30 分ごとに公開サイトを確認。ボットや確認が失敗しているあいだはアラートの issue を開いたままにする
   workflows/deps.yml       毎週、バージョン範囲内で依存関係を更新。GitHub Actions は Dependabot が更新
 ```
 
-毎日の[リンクチェック](.github/workflows/links.yml)は、各ゲームのプレイ用またはソースのリンクにリクエストを送ります。応答しないリンクは「Dead game links」というタイトルの 1 つの issue に載り、連続して何回切れていたかもそこに記録されます。3 回続くとゲームはリンク切れとしてマークされ（ファイルの `down`）、ホストが 1 日落ちただけではマークされません。マークされたゲームのリンクが再び応答すれば、マークは外れます。どの変更もプルリクエストを通じて反映され、CI が通れば自動でマージされてサイトがデプロイされます。ゲームが移転しただけなら `link.url` を直せば、次のチェックでマークが外れます。
+毎日の[リンクチェック](.github/workflows/links.yml)は、各ゲームのプレイ用またはソースのリンクにリクエストを送ります。応答しないリンクは「Dead game links」というタイトルの 1 つの issue に載り、連続して何回切れていたかもそこに記録されます。3 回続くとゲームはリンク切れとしてマークされ（ファイルの `down`）、ホストが 1 日落ちただけではマークされません。マークされたゲームのリンクが再び応答すれば、マークは外れます。どの変更もプルリクエストを通じて反映され、自動でマージされてサイトがデプロイされます。ゲームが移転しただけなら `link.url` を直せば、次のチェックでマークが外れます。
 
 ## 開発
 
@@ -223,7 +232,7 @@ pnpm --filter @vibe-arcade/web readme   # 各 README のゲーム一覧をデー
 
 ## デプロイ
 
-サイトは Cloudflare Workers で動いています。`main` へのプッシュは CI が通ると [`deploy.yml`](.github/workflows/deploy.yml) が自動でデプロイします。これにはリポジトリシークレット `CLOUDFLARE_API_TOKEN`（「Cloudflare Workers の編集」権限を持つ Cloudflare API トークン）が必要です。手でデプロイするには:
+サイトは Cloudflare Workers で動いています。`main` へのプッシュは [`deploy.yml`](.github/workflows/deploy.yml) が自動でデプロイします。これにはリポジトリシークレット `CLOUDFLARE_API_TOKEN`（「Cloudflare Workers の編集」権限を持つ Cloudflare API トークン）が必要です。手でデプロイするには:
 
 ```sh
 pnpm run deploy

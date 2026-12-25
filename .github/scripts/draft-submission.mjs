@@ -1,6 +1,6 @@
 // Turns a "Submit a game" issue into a game file, for .github/workflows/submissions.yml, which lists the game without anyone in the loop. It reads the issue form's answers from ISSUE_BODY and checks them; then it checks the claims against the world: the post must exist and be the stated creator's, and a play or source link must answer. Only then does it write packages/catalog/data/games/<slug>.json, with the like count from the post and the summary in English, which the other languages show until they are translated.
 //
-// The issue is anyone's text, so it is only ever read as data: nothing in it is run, and the only address requested is X's, built from the post's digits.
+// The issue is anyone's text, so it is only ever read as data: nothing in it is run, and the only addresses requested for the post are X's and fxtwitter's, built from the post's digits.
 //
 // It writes its outcome for the workflow to GITHUB_OUTPUT: slug and name, or problem, a sentence to post back on the issue when it cannot become a game. When X does not answer at all it exits with an error instead, as that is no fault of the issue. Run it without GITHUB_OUTPUT to see the outcome printed.
 import { appendFileSync, existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -78,16 +78,21 @@ export function gameFromForm(answers, taken) {
 
 const token = (id) => ((Number(id) / 1e15) * Math.PI).toString(36).replace(/(0+|\.)/g, '');
 
-// The post's like count and author from X's syndication endpoint, or undefined when it does not answer.
-async function lookUp(id) {
-	try {
-		const res = await fetch(`https://cdn.syndication.twimg.com/tweet-result?id=${id}&token=${token(id)}&lang=en`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20_000) });
-		if (!res.ok) return undefined;
-		const post = await res.json();
-		return post.__typename === 'Tweet' ? { likes: post.favorite_count ?? 0, author: post.user?.screen_name } : undefined;
-	} catch {
-		return undefined;
-	}
+// The post's like count and author, from X's syndication endpoint and, when that refuses, from fxtwitter, the order fetch-covers.ts reads them in; undefined when neither tells. `gone` says that fxtwitter answered and knows no such post: it was deleted, or is not public.
+export async function lookUp(id, get = fetch) {
+	const ask = async (url) => {
+		try {
+			const res = await get(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20_000) });
+			return { status: res.status, body: await res.json() };
+		} catch {
+			return undefined;
+		}
+	};
+	const first = await ask(`https://cdn.syndication.twimg.com/tweet-result?id=${id}&token=${token(id)}&lang=en`);
+	if (first?.status === 200 && first.body.__typename === 'Tweet') return { likes: first.body.favorite_count ?? 0, author: first.body.user?.screen_name };
+	const second = await ask(`https://api.fxtwitter.com/status/${id}`);
+	if (second?.status === 200 && second.body.tweet) return { likes: second.body.tweet.likes ?? 0, author: second.body.tweet.author?.screen_name };
+	return second?.status === 404 && second.body.code === 404 ? { gone: true } : undefined;
 }
 
 // A play or source link that the daily link check would call dead (link-health.mjs) is refused; one that refuses automated requests is given the benefit of the doubt, as it is in that check.
@@ -162,7 +167,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
 		game.model = normalizeModel(game.model, [...new Set(games.map((g) => g.model))]);
 		const found = await lookUp(game.post);
 		if (!found) throw new Error('X did not answer for the post; edit the issue later to try again');
-		const problem = found.author?.toLowerCase() !== game.creator.toLowerCase() ? `The post was made by @${found.author}, not @${game.creator}. The creator's handle must be the account that posted the game.` : await deadLink(game.link);
+		const problem = found.gone ? `The post ${game.post} is not on X any more, or is not public. Link one that everyone can open.` : found.author?.toLowerCase() !== game.creator.toLowerCase() ? `The post was made by @${found.author}, not @${game.creator}. The creator's handle must be the account that posted the game.` : await deadLink(game.link);
 		const verdict = problem ? undefined : await review(game);
 		if (problem) output({ problem });
 		else if (verdict?.ok === false) output({ problem: `It was not listed: ${verdict.reason}. If that is wrong, edit the issue to try again.` });

@@ -9,7 +9,7 @@
 		"url": "https://what-the-water-keeps.vercel.app/"
 	},
 	"post": "2119868968307695818",
-	"likes": 4294,
+	"likes": 4287,
 	"model": "Claude Fable 5.2",
 	"cover": "what-the-water-keeps.webp",
 	"summary": {
@@ -35,6 +35,5 @@
 		"de": "Eine Spieldemo von Claude Fable 5.2, spielbar im Browser: eine ruhige Bootsfahrt durch acht traumartige Welten.",
 		"pt-BR": "Uma demo de jogo feita pelo Claude Fable 5.2 e jogável no navegador: um passeio tranquilo de barco por oito mundos oníricos.",
 		"ru": "Игровое демо от Claude Fable 5.2, в которое можно играть в браузере: спокойная прогулка на лодке через восемь сказочных миров."
-	},
-	"down": "2026-12-01"
+	}
 }

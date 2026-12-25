@@ -29,7 +29,7 @@ Vibe Arcade 是 AI 游戏的街机厅：一份人工整理的浏览器游戏索�
 | --- | --- | --- | --- | --- |
 | [**Starry Night Rider**](https://vibe.wiz.games/games/starry-night-rider?lang=zh-CN)<br>跟着梵高骑行穿过他的《星月夜》。 | [@ebbyamir](https://x.com/ebbyamir) | 探索 | Claude Fable 5.2 | [游玩](https://starrynightrider.com) · [原帖](https://x.com/i/status/2120284261089673376) |
 | [**Saltline**](https://vibe.wiz.games/games/saltline?lang=zh-CN)<br>一次性提示生成的 FPS。模型、音效、纹理全部用代码生成，无人工反馈。 | [@felixrieseberg](https://x.com/felixrieseberg) | 射击 | Claude Fable 5.2 | [游玩](https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp) · [原帖](https://x.com/i/status/2119925633564463609) |
-| [**What the Water Keeps**](https://vibe.wiz.games/games/what-the-water-keeps?lang=zh-CN)<br>平静的小船之旅，穿过八个梦境般的世界。 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 探索 | Claude Fable 5.2 | [观看](https://x.com/i/status/2119868968307695818) |
+| [**What the Water Keeps**](https://vibe.wiz.games/games/what-the-water-keeps?lang=zh-CN)<br>平静的小船之旅，穿过八个梦境般的世界。 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 探索 | Claude Fable 5.2 | [游玩](https://what-the-water-keeps.vercel.app/) · [原帖](https://x.com/i/status/2119868968307695818) |
 | [**Mirror Earth**](https://vibe.wiz.games/games/mirror-earth?lang=zh-CN)<br>整个地球都是可破坏的游戏世界，天气与真实地球同步。 | [@mattshumer_](https://x.com/mattshumer_) | 沙盒 | Claude Fable 5.2 | [游玩](https://www.spawn.co/@mattshumer/earth) · [原帖](https://x.com/i/status/2119877065701036047) |
 | [**Portals: Endless Worlds**](https://vibe.wiz.games/games/portals-endless-worlds?lang=zh-CN)<br>450+ 个纯代码 3D 世界由传送门相连，由 25,000 个智能体建造。 | [@emollick](https://x.com/emollick) | 探索 | Claude Fable 5.2 | [游玩](https://portals-endless-worlds.netlify.app/) · [原帖](https://x.com/i/status/2119918307457577163) |
 | [**Evensong**](https://vibe.wiz.games/games/evensong?lang=zh-CN)<br>黑暗奇幻 Boss 战，可在浏览器中游玩。 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 动作 | Claude Fable 5.2 | [观看](https://x.com/i/status/2120238844754923874) |
@@ -58,15 +58,24 @@ Vibe Arcade 是 AI 游戏的街机厅：一份人工整理的浏览器游戏索�
 | [**Dead Headway**](https://vibe.wiz.games/games/dead-headway?lang=zh-CN)<br>专为速通打造的小游戏。 | [@AugustCastilIo](https://x.com/AugustCastilIo) | 动作 | Claude Fable 5.2 | [游玩](https://dead-headway.vercel.app) · [原帖](https://x.com/i/status/2120628693420904489) |
 | [**Silicon Seduction**](https://vibe.wiz.games/games/silicon-seduction?lang=zh-CN)<br>逃出去，别被诱惑。 | [@ZryMiller](https://x.com/ZryMiller) | 剧情与模拟 | Claude Fable 5.2 | [游玩](https://silicon-seduction.vercel.app/) · [原帖](https://x.com/i/status/2119918766691954691) |
 | [**Reef Dive**](https://vibe.wiz.games/games/reef-dive?lang=zh-CN)<br>用鱼叉捕鱼、躲避鲨鱼、驾驶潜艇，下潜 140 米直达蓝洞。 | [@boona11](https://x.com/boona11) | 探索 | Claude Fable 5.2 | [游玩](https://wavedash.com/games/reef-dive) · [原帖](https://x.com/i/status/2120482516733702472) |
-| [**Bayhaven**](https://vibe.wiz.games/games/bayhaven?lang=zh-CN)<br>在 3.2 公里的海滨开车漂移，14 种载具，从城市公交到会跳的低底盘车。 | [@FablestarGames](https://x.com/FablestarGames) | 沙盒 | Claude Fable 5.2 | [观看](https://x.com/i/status/2120641504951603394) |
 | [**Roost**](https://vibe.wiz.games/games/roost?lang=zh-CN)<br>越野摩托赛车：AI 对手、氮气加速、车把视角。 | [@tejas3732](https://x.com/tejas3732) | 竞速 | Claude Fable 5.2 | [游玩](https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK) · [原帖](https://x.com/i/status/2120091513657139549) |
 | [**Tria Prima**](https://vibe.wiz.games/games/tria-prima?lang=zh-CN)<br>黑暗奇幻炼金术：开放世界岛屿上的五个任务。 | [@winchxyz](https://x.com/winchxyz) | 剧情与模拟 | Claude Fable 5.2 | [游玩](https://winchxyz.github.io/tria-prima/) · [原帖](https://x.com/i/status/2120078399482020160) |
+| [**Bayhaven**](https://vibe.wiz.games/games/bayhaven?lang=zh-CN)<br>在 3.2 公里的海滨开车漂移，14 种载具，从城市公交到会跳的低底盘车。 | [@FablestarGames](https://x.com/FablestarGames) | 沙盒 | Claude Fable 5.2 | [观看](https://x.com/i/status/2120641504951603394) |
 | [**Courtyard Kings**](https://vibe.wiz.games/games/courtyard-kings?lang=zh-CN)<br>四角色格斗游戏，含 39 段语音与音效。 | [@promodenstudio](https://x.com/promodenstudio) | 动作 | Claude Fable 5.2 | [游玩](https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo) · [原帖](https://x.com/i/status/2120085977079107788) |
 | [**Stonehenge Solstice**](https://vibe.wiz.games/games/stonehenge-solstice?lang=zh-CN)<br>一个 HTML 文件里的巨石阵：草地、阴影与夏至太阳轨迹。 | [@MeltTheManual](https://x.com/MeltTheManual) | 解谜与玩具 | Claude Fable 5.2 | [游玩](https://meltthemanual.github.io/stonehenge-solstice/) · [原帖](https://x.com/i/status/2119926820963532984) |
 | [**Fortnite in Three.js**](https://vibe.wiz.games/games/fortnite-in-three-js?lang=zh-CN)<br>用 Three.js 复刻的大逃杀。 | [@aabyzov](https://x.com/aabyzov) | 动作 | Claude Fable 5.2 | [游玩](https://anton-abyzov.github.io/fortnite-3js/) · [原帖](https://x.com/i/status/2120702690845933702) |
 | [**Vippi**](https://vibe.wiz.games/games/vippi?lang=zh-CN)<br>快节奏街机风格第一人称射击。 | [@Shrit1401](https://x.com/Shrit1401) | 射击 | Claude Fable 5.2 | [游玩](https://vippi.vercel.app/) · [原帖](https://x.com/i/status/2120060593763926314) |
+| [**Big Beautiful Ballroom**](https://vibe.wiz.games/games/big-beautiful-ballroom?lang=zh-CN)<br>让Trump和捐款人同框拍照，把公众排除在外。 | [@RiggedToday](https://x.com/RiggedToday) | 动作 | OpenAI Codex | [游玩](https://rigged.today/games/big-beautiful-ballroom#play) · [原帖](https://x.com/i/status/2131172698332217504) |
+| [**Chip Happens**](https://vibe.wiz.games/games/chip-happens?lang=zh-CN)<br>把显卡寄往Shanghai、把薯片送进休息室，直到一颗土豆开始做起数学题。 | [@RiggedToday](https://x.com/RiggedToday) | 动作 | OpenAI Codex | [游玩](https://rigged.today/games/chip-happens#play) · [原帖](https://x.com/i/status/2130886170234200548) |
+| [**Guess The Animal**](https://vibe.wiz.games/games/guess-the-animal?lang=zh-CN)<br>每日动物分类学系统树图与真实野生动物及鸟类叫声猜谜游戏，涵盖365个物种和163段野外录音，可在浏览器中免费游玩。 | [@playcraftlabhq](https://x.com/playcraftlabhq) | 解谜与玩具 | Gemini + Codex | [游玩](https://guesstheanimalgame.com/) · [原帖](https://x.com/i/status/2128345625024668002) |
 | [**Lemur Blocks**](https://vibe.wiz.games/games/lemur-blocks?lang=zh-CN)<br>和一只狐猴一起，穿越 33 个像素风区域，从森林爬到山顶。 | [@jakalijey1](https://x.com/jakalijey1) | 动作 | Claude Fable 5.2 | [游玩](https://lemurblocks.heylogram.com) · [原帖](https://x.com/i/status/2128199127779492197) |
+| [**Musk vs Musk**](https://vibe.wiz.games/games/musk-vs-musk?lang=zh-CN)<br>投放汽车，匹配火箭，在整个帝国撞到天花板之前尝试收购你自己。 | [@RiggedToday](https://x.com/RiggedToday) | 解谜与玩具 | OpenAI Codex + OpenAI ImageGen | [游玩](https://rigged.today/games/musk-vs-musk#play) · [原帖](https://x.com/i/status/2130852552988397670) |
+| [**Play Size Comparison**](https://vibe.wiz.games/games/play-size-comparison?lang=zh-CN)<br>3D 真实尺度与费米估算浏览器游戏，并提供等面积（LAEA）国家面积对比，涵盖 269 个校准对象与国家。 | [@playcraftlabhq](https://x.com/playcraftlabhq) | 解谜与玩具 | Gemini + Codex | [游玩](https://playsizecomparison.com/) · [原帖](https://x.com/i/status/2128346787660595275) |
+| [**Train Your Replacement**](https://vibe.wiz.games/games/train-your-replacement?lang=zh-CN)<br>先教办公室机器人学会你的签名，然后在它签下你的辞职信之前，把一份加薪通知塞到它的笔下。 | [@RiggedToday](https://x.com/RiggedToday) | 剧情与模拟 | OpenAI Codex | [游玩](https://rigged.today/games/train-your-replacement#play) · [原帖](https://x.com/i/status/2132059346540609814) |
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=zh-CN)<br>受印度尼西亚群岛的文化与视觉风格启发的街机风格游戏。 | [@abusofianid](https://x.com/abusofianid) | 探索 | Gemini + ChatGPT | [源码](https://github.com/abusofianid/game-wave-rider-nusantara) · [原帖](https://x.com/i/status/2121088313658572857) |
+| [**Word Ladder Game**](https://vibe.wiz.games/games/word-ladder-game?lang=zh-CN)<br>每日刘易斯·卡罗尔单词阶梯谜题，以及包含79,648个单词的ENABLE2K单词链谜题，配有可触摸的3D方块和BFS最短路径求解器。 | [@playcraftlabhq](https://x.com/playcraftlabhq) | 解谜与玩具 | Claude Opus + GPT | [游玩](https://getwordladder.com/) · [原帖](https://x.com/i/status/2132495377740038492) |
+| [**WordJump**](https://vibe.wiz.games/games/wordjump?lang=zh-CN)<br>免费的每日单词阶梯：每次只改变一个字母，以尽可能少的步数，从起始单词一路变到目标单词。 | [@mon_YST](https://x.com/mon_YST) | 解谜与玩具 | WorkBuddy (AI coding agent) — code written + AI under my direction + reviewed + tested by me | [游玩](https://wordjump.fun/) · [原帖](https://x.com/i/status/2135930664071643315) |
+| [**Yohon: Bound Souls**](https://vibe.wiz.games/games/yohon-bound-souls?lang=zh-CN)<br>《Yohon: Bound Souls》是一款浏览器中的休闲武侠网游：将堕落的灵体收服为伙伴，共有14个门派、210个伙伴，支持四人组队和玩家市场。 | [@ugiomin31](https://x.com/ugiomin31) | 动作 | Claude | [游玩](https://ugiomin31-ops.itch.io/gangho-hero-mockup) · [原帖](https://x.com/i/status/2131253723129401686) |
 <!-- games:end -->
 
 ## 收录标准
@@ -84,7 +93,7 @@ Vibe Arcade 是 AI 游戏的街机厅：一份人工整理的浏览器游戏索�
 - 填写 [Submit a game](https://github.com/yldm-tech/awesome-vibe-games/issues/new?template=submit-game.yml) issue 表单。表单需要游戏名、作者的 X 账号、帖子、链接、类型、模型和一句英文简介。提交者不必是作者本人。
 - 或者把游戏连同可玩的链接发到 X 上，并 @ [@suzukaze_haduki](https://x.com/suzukaze_haduki)。
 
-[投稿工作流](.github/workflows/submissions.yml)会在几分钟内自动上架游戏，全程无人值守。它会检查帖子是否存在、是否由作者本人发布，游玩或源码链接能否打开，游戏是否已收录；然后从帖子取封面、短片和作者头像，开一个关闭该 issue 的 PR，CI 通过后自动合并并部署网站。如果有问题，它会在 issue 里说明，编辑 issue 就会重试。简介先以英文上线，其他语言在翻译前显示英文。也欢迎直接提 pull request 添加游戏文件。注册不满七天的 GitHub 账号、已有三份投稿待处理的提交者，以及[屏蔽名单](.github/submission-blocklist.txt)上的人，都不会被自动收录。仓库配置了模型 API key（`EVERYAPI_API_KEY`）时，机器人还会把简介翻译成另外九种语言，并拒绝明显是垃圾或恶意内容的投稿。
+[投稿工作流](.github/workflows/submissions.yml)会在几分钟内自动上架游戏，全程无人值守。它会检查帖子是否存在、是否由作者本人发布，游玩或源码链接能否打开，游戏是否已收录；然后从帖子取封面、短片和作者头像，开一个关闭该 issue 的 PR，自动合并并部署网站。如果有问题，它会在 issue 里说明，编辑 issue 就会重试。简介先以英文上线，其他语言在翻译前显示英文。也欢迎直接提 pull request 添加游戏文件。注册不满七天的 GitHub 账号、已有三份投稿待处理的提交者，以及[屏蔽名单](.github/submission-blocklist.txt)上的人，都不会被自动收录。仓库配置了模型 API key（`EVERYAPI_API_KEY`）时，机器人还会把简介翻译成另外九种语言，并拒绝明显是垃圾或恶意内容的投稿。
 
 ## 游戏文件格式
 
@@ -189,13 +198,13 @@ packages/catalog/          @vibe-arcade/catalog：数据以及由它派生的一
 .github/
   ISSUE_TEMPLATE/          Submit a game 表单
   workflows/ci.yml         在每个 pull request 和 main 上做类型检查、测试和构建
-  workflows/deploy.yml     main 上 CI 通过后部署到 Cloudflare Workers
+  workflows/deploy.yml     每次推送到 main 后部署到 Cloudflare Workers
   workflows/links.yml      每天检查所有游戏链接，链接持续失效的游戏会收到一个标记用的 PR
   workflows/uptime.yml     每半小时检查线上站点；机器人或检查失败时会保持一个提醒 issue 打开
   workflows/deps.yml       每周在版本范围内更新依赖；GitHub Actions 的版本由 Dependabot 维护
 ```
 
-每天的[链接检查](.github/workflows/links.yml)会请求每款游戏的游玩或源码链接。不再响应的链接会列在一个标题为“Dead game links”的 issue 里，issue 同时记录它连续多少次检查都失效。连续三次之后，游戏会被标记为链接失效（游戏文件里的 `down`），所以主机只宕机一天不会触发标记；被标记的游戏链接恢复响应后，标记会被去掉。每次变更都通过一个 PR 落地，CI 通过后自动合并并部署网站。如果游戏只是换了地址，改正它的 `link.url` 即可，下次检查时标记会自动去掉。
+每天的[链接检查](.github/workflows/links.yml)会请求每款游戏的游玩或源码链接。不再响应的链接会列在一个标题为“Dead game links”的 issue 里，issue 同时记录它连续多少次检查都失效。连续三次之后，游戏会被标记为链接失效（游戏文件里的 `down`），所以主机只宕机一天不会触发标记；被标记的游戏链接恢复响应后，标记会被去掉。每次变更都通过一个 PR 落地，自动合并并部署网站。如果游戏只是换了地址，改正它的 `link.url` 即可，下次检查时标记会自动去掉。
 
 ## 开发
 
@@ -223,7 +232,7 @@ pnpm --filter @vibe-arcade/web readme   # 根据数据重新生成各 README 里
 
 ## 部署
 
-网站运行在 Cloudflare Workers 上。每次推送到 `main` 且 CI 通过后，由 [`deploy.yml`](.github/workflows/deploy.yml) 自动部署，它需要仓库 secret `CLOUDFLARE_API_TOKEN`（一个带“编辑 Cloudflare Workers”权限的 Cloudflare API token）。手动部署：
+网站运行在 Cloudflare Workers 上。每次推送到 `main` 后，由 [`deploy.yml`](.github/workflows/deploy.yml) 自动部署，它需要仓库 secret `CLOUDFLARE_API_TOKEN`（一个带“编辑 Cloudflare Workers”权限的 Cloudflare API token）。手动部署：
 
 ```sh
 pnpm run deploy
