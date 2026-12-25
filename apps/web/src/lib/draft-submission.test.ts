@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error The workflow's script is plain JavaScript with no type declarations.
-import { gameFromForm, readForm, sentence, slugOf } from '../../../../.github/scripts/draft-submission.mjs';
+import { gameFromForm, lookUp, readForm, sentence, slugOf } from '../../../../.github/scripts/draft-submission.mjs';
 
 // An issue body as GitHub writes a filled-in "Submit a game" form.
 const form = (answers: Record<string, string>) => Object.entries(answers).map(([label, value]) => `### ${label}\n\n${value || '_No response_'}`).join('\n\n');
@@ -60,5 +60,31 @@ describe('reading the submit form', () => {
 		expect(draft({ 'Play, source or watch URL': 'http://kit.example' }).problem).toMatch(/https/);
 		expect(draft({ 'Game name': '' }).problem).toMatch(/missing/);
 		expect(draft({ 'One-line description in English': 'x'.repeat(161) }).problem).toMatch(/162 characters long/);
+	});
+});
+
+describe('looking the post up', () => {
+	// Answers as the two sources give them, by the host asked.
+	const answering = (answers: Record<string, { status: number; body: unknown }>) => async (url: string) => {
+		const answer = answers[new URL(url).host];
+		if (!answer) throw new Error('refused');
+		return new Response(JSON.stringify(answer.body), { status: answer.status });
+	};
+	const forbidden = { status: 403, body: { error: 'Forbidden.' } };
+
+	it("takes X's own answer first", async () => {
+		const get = answering({ 'cdn.syndication.twimg.com': { status: 200, body: { __typename: 'Tweet', favorite_count: 7, user: { screen_name: 'someone' } } } });
+		expect(await lookUp('2119925633564463610', get)).toEqual({ likes: 7, author: 'someone' });
+	});
+
+	it('asks fxtwitter when X refuses', async () => {
+		const get = answering({ 'cdn.syndication.twimg.com': forbidden, 'api.fxtwitter.com': { status: 200, body: { code: 200, tweet: { likes: 3, author: { screen_name: 'someone' } } } } });
+		expect(await lookUp('2119925633564463610', get)).toEqual({ likes: 3, author: 'someone' });
+	});
+
+	it('tells a post that is gone from sources that do not answer', async () => {
+		expect(await lookUp('2119925633564463610', answering({ 'cdn.syndication.twimg.com': forbidden, 'api.fxtwitter.com': { status: 404, body: { code: 404, message: 'NOT_FOUND' } } }))).toEqual({ gone: true });
+		expect(await lookUp('2119925633564463610', answering({ 'cdn.syndication.twimg.com': forbidden, 'api.fxtwitter.com': { status: 500, body: {} } }))).toBeUndefined();
+		expect(await lookUp('2119925633564463610', answering({}))).toBeUndefined();
 	});
 });

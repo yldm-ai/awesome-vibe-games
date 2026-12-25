@@ -66,10 +66,17 @@ Vibe Arcade는 AI로 만든 게임의 오락실입니다. 주로 AI 모델에 �
 | [**Fortnite in Three.js**](https://vibe.wiz.games/games/fortnite-in-three-js?lang=ko)<br>Three.js로 만든 배틀로열 클론. | [@aabyzov](https://x.com/aabyzov) | 액션 | Claude Fable 5.2 | [플레이](https://anton-abyzov.github.io/fortnite-3js/) · [게시물](https://x.com/i/status/2120702690845933702) |
 | [**Vippi**](https://vibe.wiz.games/games/vippi?lang=ko)<br>빠른 아케이드 스타일 1인칭 슈터. | [@Shrit1401](https://x.com/Shrit1401) | 슈터 | Claude Fable 5.2 | [플레이](https://vippi.vercel.app/) · [게시물](https://x.com/i/status/2120060593763926314) |
 | [**Abyssal Reel**](https://vibe.wiz.games/games/abyssal-reel?lang=ko)<br>Cast past ocean hazards, reel up 16 marine species across 4 sea zones, upgrade 6 vessels, and unlock Endless Abyss mode. | [@shihebamrii](https://x.com/shihebamrii) | 액션 | Gemini | [플레이](https://playgama.ai/play/2hxljx2yoh3ug6) · [게시물](https://x.com/i/status/2133695143693693380) |
+| [**Big Beautiful Ballroom**](https://vibe.wiz.games/games/big-beautiful-ballroom?lang=ko)<br>Trump와 기부자를 같은 사진에 담고, 대중은 빼놓으세요. | [@RiggedToday](https://x.com/RiggedToday) | 액션 | OpenAI Codex | [플레이](https://rigged.today/games/big-beautiful-ballroom#play) · [게시물](https://x.com/i/status/2131172698332217504) |
 | [**Chip Happens**](https://vibe.wiz.games/games/chip-happens?lang=ko)<br>GPU를 Shanghai로 보내고 감자칩을 라운지로 보내다 보면, 감자 한 알이 계산을 하기 시작한다. | [@RiggedToday](https://x.com/RiggedToday) | 액션 | OpenAI Codex | [플레이](https://rigged.today/games/chip-happens#play) · [게시물](https://x.com/i/status/2130886170234200548) |
+| [**Guess The Animal**](https://vibe.wiz.games/games/guess-the-animal?lang=ko)<br>365종과 163개의 야생 녹음을 담은, 매일 제공되는 동물 분류 계통도 및 실제 야생동물·새 울음소리 맞히기 게임. 브라우저에서 무료로 즐길 수 있습니다. | [@playcraftlabhq](https://x.com/playcraftlabhq) | 퍼즐·장난감 | Gemini + Codex | [플레이](https://guesstheanimalgame.com/) · [게시물](https://x.com/i/status/2128345625024668002) |
+| [**Lemur Blocks**](https://vibe.wiz.games/games/lemur-blocks?lang=ko)<br>여우원숭이와 함께 33개의 픽셀 아트 구역을 지나 숲에서 정상까지 오르세요. | [@jakalijey1](https://x.com/jakalijey1) | 액션 | Claude Fable 5.2 | [플레이](https://lemurblocks.heylogram.com) · [게시물](https://x.com/i/status/2128199127779492197) |
 | [**Musk vs Musk**](https://vibe.wiz.games/games/musk-vs-musk?lang=ko)<br>자동차를 떨어뜨리고 로켓을 맞추며, 제국 전체가 천장에 부딪히기 전에 자기 자신을 인수해 보세요. | [@RiggedToday](https://x.com/RiggedToday) | 퍼즐·장난감 | OpenAI Codex + OpenAI ImageGen | [플레이](https://rigged.today/games/musk-vs-musk#play) · [게시물](https://x.com/i/status/2130852552988397670) |
+| [**Play Size Comparison**](https://vibe.wiz.games/games/play-size-comparison?lang=ko)<br>3D 실제 크기 감각과 페르미 추정을 다루는 브라우저 게임이며, 등면적(LAEA) 국가 면적 비교 기능을 포함해 269개의 보정된 대상과 국가를 다룹니다. | [@playcraftlabhq](https://x.com/playcraftlabhq) | 퍼즐·장난감 | Gemini + Codex | [플레이](https://playsizecomparison.com/) · [게시물](https://x.com/i/status/2128346787660595275) |
 | [**Train Your Replacement**](https://vibe.wiz.games/games/train-your-replacement?lang=ko)<br>사무실 봇에게 당신의 서명을 가르친 뒤, 사직서에 서명하기 전에 그 펜 밑으로 임금 인상 통지서를 슬쩍 밀어 넣으세요. | [@RiggedToday](https://x.com/RiggedToday) | 스토리·시뮬 | OpenAI Codex | [플레이](https://rigged.today/games/train-your-replacement#play) · [게시물](https://x.com/i/status/2132059346540609814) |
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=ko)<br>인도네시아 군도의 문화와 시각적 정체성에서 영감을 받은 아케이드 스타일 게임. | [@abusofianid](https://x.com/abusofianid) | 탐험 | Gemini + ChatGPT | [소스](https://github.com/abusofianid/game-wave-rider-nusantara) · [게시물](https://x.com/i/status/2121088313658572857) |
+| [**Word Ladder Game**](https://vibe.wiz.games/games/word-ladder-game?lang=ko)<br>매일 제공되는 루이스 캐럴 워드 래더 퍼즐과 79,648개 단어의 ENABLE2K 단어 사슬 퍼즐. 입체감 있는 3D 타일과 BFS 최단 경로 솔버를 갖추고 있습니다. | [@playcraftlabhq](https://x.com/playcraftlabhq) | 퍼즐·장난감 | Claude Opus + GPT | [플레이](https://getwordladder.com/) · [게시물](https://x.com/i/status/2132495377740038492) |
+| [**WordJump**](https://vibe.wiz.games/games/wordjump?lang=ko)<br>무료 일일 단어 사다리 게임: 한 번에 한 글자씩 바꾸며 시작 단어에서 목표 단어까지 최소한의 단계로 올라가세요. | [@mon_YST](https://x.com/mon_YST) | 퍼즐·장난감 | WorkBuddy (AI coding agent) — code written + AI under my direction + reviewed + tested by me | [플레이](https://wordjump.fun/) · [게시물](https://x.com/i/status/2135930664071643315) |
+| [**Yohon: Bound Souls**](https://vibe.wiz.games/games/yohon-bound-souls?lang=ko)<br>《Yohon: Bound Souls》는 브라우저에서 즐기는 캐주얼 무협 온라인 RPG입니다. 쓰러진 영혼을 사역마로 묶어 동료로 삼을 수 있고, 14개 문파, 210마리의 사역마, 4인 파티, 플레이어 마켓이 있습니다. | [@ugiomin31](https://x.com/ugiomin31) | 액션 | Claude | [플레이](https://ugiomin31-ops.itch.io/gangho-hero-mockup) · [게시물](https://x.com/i/status/2131253723129401686) |
 <!-- games:end -->
 
 ## 등재 기준
@@ -87,7 +94,7 @@ Vibe Arcade는 AI로 만든 게임의 오락실입니다. 주로 AI 모델에 �
 - [Submit a game](https://github.com/yldm-tech/awesome-vibe-games/issues/new?template=submit-game.yml) 이슈 양식을 여세요. 게임 이름, 제작자의 X 핸들, 게시물, 링크, 장르, 모델, 영어로 쓴 한 줄 설명을 입력합니다. 제작자 본인이 아니어도 됩니다.
 - 또는 플레이할 수 있는 링크와 함께 게임을 X에 올리고 [@suzukaze_haduki](https://x.com/suzukaze_haduki)를 태그하세요.
 
-[제출 워크플로](.github/workflows/submissions.yml)가 사람의 개입 없이 몇 분 안에 게임을 등재합니다. 게시물이 존재하고 제작자 본인이 올린 것인지, 플레이 또는 소스 링크가 응답하는지, 아직 등재되지 않은 게임인지 확인한 뒤 게시물에서 커버, 클립, 제작자 아바타를 가져오고, 이슈를 닫는 풀 리퀘스트를 열어 CI가 통과하면 병합하고 사이트를 배포합니다. 문제가 있으면 이슈에 알리고, 이슈를 수정하면 다시 시도합니다. 요약은 먼저 영어로 올라가며, 번역되기 전까지 다른 언어에서도 영어가 표시됩니다. 게임 파일을 직접 추가하는 pull request도 환영합니다.만든 지 7일이 안 된 GitHub 계정, 이미 제출 세 건이 대기 중인 제출자, [차단 목록](.github/submission-blocklist.txt)에 있는 사람은 자동으로 등재되지 않습니다. 저장소에 모델 API 키(`EVERYAPI_API_KEY`)가 설정되어 있으면 봇이 요약을 나머지 9개 언어로 번역하고, 명백한 스팸이나 악의적인 제출은 거절합니다.
+[제출 워크플로](.github/workflows/submissions.yml)가 사람의 개입 없이 몇 분 안에 게임을 등재합니다. 게시물이 존재하고 제작자 본인이 올린 것인지, 플레이 또는 소스 링크가 응답하는지, 아직 등재되지 않은 게임인지 확인한 뒤 게시물에서 커버, 클립, 제작자 아바타를 가져오고, 이슈를 닫는 풀 리퀘스트를 열어 병합하고 사이트를 배포합니다. 문제가 있으면 이슈에 알리고, 이슈를 수정하면 다시 시도합니다. 요약은 먼저 영어로 올라가며, 번역되기 전까지 다른 언어에서도 영어가 표시됩니다. 게임 파일을 직접 추가하는 pull request도 환영합니다.만든 지 7일이 안 된 GitHub 계정, 이미 제출 세 건이 대기 중인 제출자, [차단 목록](.github/submission-blocklist.txt)에 있는 사람은 자동으로 등재되지 않습니다. 저장소에 모델 API 키(`EVERYAPI_API_KEY`)가 설정되어 있으면 봇이 요약을 나머지 9개 언어로 번역하고, 명백한 스팸이나 악의적인 제출은 거절합니다.
 
 ## 게임 파일 형식
 
@@ -192,13 +199,13 @@ packages/catalog/          @vibe-arcade/catalog: 데이터와 거기서 파생�
 .github/
   ISSUE_TEMPLATE/          Submit a game 양식
   workflows/ci.yml         모든 pull request와 main에서 타입 검사, 테스트, 빌드
-  workflows/deploy.yml     main에서 CI가 통과하면 Cloudflare Workers에 배포
+  workflows/deploy.yml     main에 푸시할 때마다 Cloudflare Workers에 배포
   workflows/links.yml      모든 게임 링크를 매일 검사하고, 계속 끊겨 있는 게임을 표시하는 풀 리퀘스트를 생성
   workflows/uptime.yml     30분마다 운영 사이트를 확인. 봇이나 확인이 실패하는 동안 알림 이슈를 열어 둠
   workflows/deps.yml       매주 버전 범위 안에서 의존성 업데이트. GitHub Actions 버전은 Dependabot이 관리
 ```
 
-매일 실행되는 [링크 검사](.github/workflows/links.yml)는 각 게임의 플레이 또는 소스 링크에 요청을 보냅니다. 응답하지 않는 링크는 "Dead game links"라는 제목의 이슈 하나에 실리고, 몇 번 연속으로 끊겨 있었는지도 그곳에 기록됩니다. 세 번 연속이면 게임이 링크 끊김으로 표시되며(파일의 `down`), 호스트가 하루 내려간 정도로는 표시되지 않습니다. 표시된 게임의 링크가 다시 응답하면 표시가 지워집니다. 모든 변경은 풀 리퀘스트로 반영되며, CI가 통과하면 자동으로 병합되고 사이트가 배포됩니다. 게임이 주소만 옮겼다면 `link.url`을 고치면 다음 검사에서 표시가 지워집니다.
+매일 실행되는 [링크 검사](.github/workflows/links.yml)는 각 게임의 플레이 또는 소스 링크에 요청을 보냅니다. 응답하지 않는 링크는 "Dead game links"라는 제목의 이슈 하나에 실리고, 몇 번 연속으로 끊겨 있었는지도 그곳에 기록됩니다. 세 번 연속이면 게임이 링크 끊김으로 표시되며(파일의 `down`), 호스트가 하루 내려간 정도로는 표시되지 않습니다. 표시된 게임의 링크가 다시 응답하면 표시가 지워집니다. 모든 변경은 풀 리퀘스트로 반영되며, 자동으로 병합되고 사이트가 배포됩니다. 게임이 주소만 옮겼다면 `link.url`을 고치면 다음 검사에서 표시가 지워집니다.
 
 ## 개발
 
@@ -226,7 +233,7 @@ pnpm --filter @vibe-arcade/web readme   # 데이터로 각 README의 게임 목�
 
 ## 배포
 
-사이트는 Cloudflare Workers에서 실행됩니다. `main`에 푸시하고 CI가 통과하면 [`deploy.yml`](.github/workflows/deploy.yml)이 자동으로 배포하며, 저장소 시크릿 `CLOUDFLARE_API_TOKEN`("Cloudflare Workers 편집" 권한이 있는 Cloudflare API 토큰)이 필요합니다. 직접 배포하려면:
+사이트는 Cloudflare Workers에서 실행됩니다. `main`에 푸시하면 [`deploy.yml`](.github/workflows/deploy.yml)이 자동으로 배포하며, 저장소 시크릿 `CLOUDFLARE_API_TOKEN`("Cloudflare Workers 편집" 권한이 있는 Cloudflare API 토큰)이 필요합니다. 직접 배포하려면:
 
 ```sh
 pnpm run deploy

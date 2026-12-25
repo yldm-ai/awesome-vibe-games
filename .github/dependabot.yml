@@ -1,4 +1,4 @@
-# Dependabot keeps the GitHub Actions the workflows use up to date, in one grouped pull request a week; .github/workflows/dependabot-merge.yml merges it once CI passes. The npm dependencies are updated by .github/workflows/deps.yml instead, with the repository's own pnpm.
+# Dependabot keeps the GitHub Actions the workflows use up to date, in one grouped pull request a week; .github/workflows/dependabot-merge.yml merges it. The npm dependencies are updated by .github/workflows/deps.yml instead, with the repository's own pnpm.
 version: 2
 updates:
   - package-ecosystem: github-actions

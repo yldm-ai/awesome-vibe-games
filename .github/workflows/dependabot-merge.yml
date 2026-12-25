@@ -1,7 +1,8 @@
 name: Dependabot merge
 
-# Turns on auto-merge for Dependabot's pull requests, so GitHub merges each once CI passes. Dependabot only updates the GitHub Actions the workflows use (.github/dependabot.yml), which do not change the site, so no deploy follows.
-on: pull_request
+# Turns on auto-merge for Dependabot's pull requests, so GitHub merges each as soon as the branch protection of main allows it. Dependabot only updates the GitHub Actions the workflows use (.github/dependabot.yml), which do not change the site, so no deploy follows.
+on:
+  workflow_dispatch:
 
 permissions:
   contents: write

@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "yohon-bound-souls",
+	"name": "Yohon: Bound Souls",
+	"creator": "ugiomin31",
+	"genre": "Action",
+	"link": {
+		"type": "play",
+		"url": "https://ugiomin31-ops.itch.io/gangho-hero-mockup"
+	},
+	"post": "2131253723129401686",
+	"likes": 0,
+	"model": "Claude",
+	"cover": "yohon-bound-souls.webp",
+	"summary": {
+		"en": "Casual wuxia online RPG in the browser: bind fallen spirits as familiars, 14 sects, 210 familiars, parties of four and a player market.",
+		"zh-CN": "《Yohon: Bound Souls》是一款浏览器中的休闲武侠网游：将堕落的灵体收服为伙伴，共有14个门派、210个伙伴，支持四人组队和玩家市场。",
+		"zh-TW": "《Yohon: Bound Souls》是一款瀏覽器中的休閒武俠網路角色扮演遊戲：將墮落的靈魂收服為伙伴，共有14個門派、210個伙伴，支援四人組隊與玩家市集。",
+		"ja": "《Yohon: Bound Souls》は、ブラウザで遊べるカジュアルな武侠オンラインRPG。堕ちた精霊を使い魔として従え、14の流派、210体の使い魔、4人パーティ、プレイヤー市場を備えています。",
+		"ko": "《Yohon: Bound Souls》는 브라우저에서 즐기는 캐주얼 무협 온라인 RPG입니다. 쓰러진 영혼을 사역마로 묶어 동료로 삼을 수 있고, 14개 문파, 210마리의 사역마, 4인 파티, 플레이어 마켓이 있습니다.",
+		"es": "Juego de rol online de wuxia casual en el navegador: vincula espíritus caídos como familiares, 14 sectas, 210 familiares, grupos de cuatro y un mercado de jugadores.",
+		"fr": "Jeu de rôle en ligne wuxia décontracté dans le navigateur : liez des esprits déchus comme familiers, 14 sectes, 210 familiers, groupes de quatre et un marché entre joueurs.",
+		"de": "Casual-Wuxia-Online-Rollenspiel im Browser: Gefallene Geister als Vertraute binden, 14 Sekten, 210 Vertraute, Gruppen zu viert und ein Spielermarkt.",
+		"pt-BR": "RPG online casual de wuxia no navegador: vincule espíritos caídos como familiares, 14 seitas, 210 familiares, grupos de quatro jogadores e um mercado entre jogadores.",
+		"ru": "Казуальная онлайн-RPG в жанре уся прямо в браузере: привязывайте павших духов как фамильяров, 14 сект, 210 фамильяров, группы по четыре игрока и рынок игроков."
+	},
+	"added": "2026-12-25"
+}

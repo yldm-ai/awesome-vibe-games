@@ -1,6 +1,6 @@
 name: Dependencies
 
-# Updates the dependencies once a week within the version ranges in package.json (pnpm update: minor and patch releases), and lands the update through one pull request from bot/deps once typecheck, tests and the build pass here and CI passes on the pull request; it then merges itself and deploys (.github/scripts/merge-when-green.sh). A major release changes a range and is left to a person. GitHub Actions' own versions are kept up by Dependabot (.github/dependabot.yml).
+# Updates the dependencies once a week within the version ranges in package.json (pnpm update: minor and patch releases), and lands the update through one pull request from bot/deps once typecheck, tests and the build pass here; it then merges itself and deploys (.github/scripts/merge-when-green.sh). A major release changes a range and is left to a person. GitHub Actions' own versions are kept up by Dependabot (.github/dependabot.yml).
 on:
   schedule:
     - cron: '23 4 * * 2'
@@ -58,7 +58,7 @@ jobs:
           {
             echo "## Summary"
             echo
-            echo "The weekly dependency update, within the ranges in package.json. Typecheck, tests and the build passed on it before this was opened; it merges itself once CI passes."
+            echo "The weekly dependency update, within the ranges in package.json. Typecheck, tests and the build passed on it before this was opened; it merges itself."
             echo
             node .github/scripts/deps-diff.mjs "$RUNNER_TEMP/before.json" "$RUNNER_TEMP/after.json"
             echo
