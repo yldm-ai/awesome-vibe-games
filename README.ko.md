@@ -70,6 +70,7 @@ Vibe Arcade는 AI로 만든 게임의 오락실입니다. 주로 AI 모델에 �
 | [**Musk vs Musk**](https://vibe.wiz.games/games/musk-vs-musk?lang=ko)<br>자동차를 떨어뜨리고 로켓을 맞추며, 제국 전체가 천장에 부딪히기 전에 자기 자신을 인수해 보세요. | [@RiggedToday](https://x.com/RiggedToday) | 퍼즐·장난감 | OpenAI Codex + OpenAI ImageGen | [플레이](https://rigged.today/games/musk-vs-musk#play) · [게시물](https://x.com/i/status/2130852552988397670) |
 | [**Train Your Replacement**](https://vibe.wiz.games/games/train-your-replacement?lang=ko)<br>사무실 봇에게 당신의 서명을 가르친 뒤, 사직서에 서명하기 전에 그 펜 밑으로 임금 인상 통지서를 슬쩍 밀어 넣으세요. | [@RiggedToday](https://x.com/RiggedToday) | 스토리·시뮬 | OpenAI Codex | [플레이](https://rigged.today/games/train-your-replacement#play) · [게시물](https://x.com/i/status/2132059346540609814) |
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=ko)<br>인도네시아 군도의 문화와 시각적 정체성에서 영감을 받은 아케이드 스타일 게임. | [@abusofianid](https://x.com/abusofianid) | 탐험 | Gemini + ChatGPT | [소스](https://github.com/abusofianid/game-wave-rider-nusantara) · [게시물](https://x.com/i/status/2121088313658572857) |
+| [**WordJump**](https://vibe.wiz.games/games/wordjump?lang=ko)<br>무료 일일 단어 사다리 게임: 한 번에 한 글자씩 바꾸며 시작 단어에서 목표 단어까지 최소한의 단계로 올라가세요. | [@mon_YST](https://x.com/mon_YST) | 퍼즐·장난감 | WorkBuddy (AI coding agent) — code written + AI under my direction + reviewed + tested by me | [플레이](https://wordjump.fun/) · [게시물](https://x.com/i/status/2135930664071643315) |
 <!-- games:end -->
 
 ## 등재 기준
