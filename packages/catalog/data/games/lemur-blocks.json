@@ -1,0 +1,40 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "lemur-blocks",
+	"name": "Lemur Blocks",
+	"creator": "jakalijey1",
+	"genre": "Action",
+	"link": {
+		"type": "play",
+		"url": "https://lemurblocks.heylogram.com"
+	},
+	"post": "2128199127779492197",
+	"likes": 0,
+	"model": "Claude Fable 5.2",
+	"cover": "lemur-blocks.webp",
+	"summary": {
+		"en": "Climb with a lemur from the forest to the summit through 33 pixel-art zones.",
+		"zh-CN": "和一只狐猴一起，穿越 33 个像素风区域，从森林爬到山顶。",
+		"zh-TW": "和一隻狐猴一起，穿越 33 個像素風區域，從森林爬到山頂。",
+		"ja": "キツネザルと一緒に、33のピクセルアートのゾーンを越えて森から山頂へ登る。",
+		"ko": "여우원숭이와 함께 33개의 픽셀 아트 구역을 지나 숲에서 정상까지 오르세요.",
+		"es": "Sube con un lémur desde el bosque hasta la cima a través de 33 zonas de pixel art.",
+		"fr": "Grimpez avec un lémurien de la forêt au sommet à travers 33 zones en pixel art.",
+		"de": "Klettere mit einem Lemuren durch 33 Pixel-Art-Zonen vom Wald bis zum Gipfel.",
+		"pt-BR": "Escale com um lêmure da floresta até o cume por 33 zonas em pixel art.",
+		"ru": "Поднимитесь с лемуром из леса на вершину через 33 пиксельные зоны."
+	},
+	"pitch": {
+		"en": "A pixel-art climbing game: a lemur climbs from the forest to the summit through 33 zones, mining blocks, crafting gear and flying between planets.",
+		"zh-CN": "一款像素风攀爬游戏：狐猴从森林爬到山顶，穿越 33 个区域，一路挖方块、打造装备，还能在星球之间飞行。",
+		"zh-TW": "一款像素風攀爬遊戲：狐猴從森林爬到山頂，穿越 33 個區域，一路挖方塊、打造裝備，還能在星球之間飛行。",
+		"ja": "ピクセルアートの登山ゲーム。キツネザルが33のゾーンを越えて森から山頂へ登り、ブロックを掘り、装備を作り、惑星の間を飛ぶ。",
+		"ko": "픽셀 아트 등반 게임. 여우원숭이가 33개 구역을 지나 숲에서 정상까지 오르며 블록을 캐고, 장비를 만들고, 행성 사이를 날아다닙니다.",
+		"es": "Un juego de escalada en pixel art: un lémur sube del bosque a la cima por 33 zonas, minando bloques, fabricando equipo y volando entre planetas.",
+		"fr": "Un jeu d’escalade en pixel art : un lémurien grimpe de la forêt au sommet à travers 33 zones, en minant des blocs, en fabriquant de l’équipement et en volant entre les planètes.",
+		"de": "Ein Pixel-Art-Kletterspiel: Ein Lemur klettert durch 33 Zonen vom Wald bis zum Gipfel, baut Blöcke ab, stellt Ausrüstung her und fliegt zwischen Planeten.",
+		"pt-BR": "Um jogo de escalada em pixel art: um lêmure sobe da floresta até o cume por 33 zonas, minerando blocos, criando equipamentos e voando entre planetas.",
+		"ru": "Пиксельная игра-восхождение: лемур поднимается из леса на вершину через 33 зоны, добывает блоки, создаёт снаряжение и летает между планетами."
+	},
+	"added": "2026-12-25"
+}
