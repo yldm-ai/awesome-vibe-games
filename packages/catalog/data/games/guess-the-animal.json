@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "guess-the-animal",
+	"name": "Guess The Animal",
+	"creator": "playcraftlabhq",
+	"genre": "Puzzle & toys",
+	"link": {
+		"type": "play",
+		"url": "https://guesstheanimalgame.com/"
+	},
+	"post": "2128345625024668002",
+	"likes": 0,
+	"model": "Gemini + Codex",
+	"cover": "guess-the-animal.webp",
+	"summary": {
+		"en": "Daily animal taxonomy cladogram and real wildlife/bird sound guessing game across 365 species and 163 field recordings, free in-browser.",
+		"zh-CN": "每日动物分类学系统树图与真实野生动物及鸟类叫声猜谜游戏，涵盖365个物种和163段野外录音，可在浏览器中免费游玩。",
+		"zh-TW": "每日動物分類學系統樹圖與真實野生動物及鳥類叫聲猜謎遊戲，涵蓋365個物種和163段野外錄音，可在瀏覽器中免費遊玩。",
+		"ja": "365種と163の野外録音を収録した、毎日の動物分類系統樹と実際の野生動物・鳥の鳴き声を当てるブラウザ無料ゲーム。",
+		"ko": "365종과 163개의 야생 녹음을 담은, 매일 제공되는 동물 분류 계통도 및 실제 야생동물·새 울음소리 맞히기 게임. 브라우저에서 무료로 즐길 수 있습니다.",
+		"es": "Juego diario de adivinanzas con un cladograma taxonómico animal y sonidos reales de fauna y aves, con 365 especies y 163 grabaciones de campo, gratis en el navegador.",
+		"fr": "Jeu quotidien de devinettes mêlant un cladogramme taxonomique animal et de vrais sons de faune et d'oiseaux, avec 365 espèces et 163 enregistrements de terrain, gratuit dans le navigateur.",
+		"de": "Tägliches Ratespiel mit einem tierischen Taxonomie-Kladogramm und echten Wildtier- und Vogelstimmen: 365 Arten und 163 Feldaufnahmen, kostenlos im Browser.",
+		"pt-BR": "Jogo diário de adivinhação com um cladograma taxonômico de animais e sons reais de vida selvagem e aves, com 365 espécies e 163 gravações de campo, grátis no navegador.",
+		"ru": "Ежедневная игра-угадайка с таксономической кладограммой животных и реальными звуками диких животных и птиц: 365 видов и 163 полевые записи, бесплатно в браузере."
+	},
+	"added": "2026-12-25"
+}
