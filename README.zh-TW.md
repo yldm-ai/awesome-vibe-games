@@ -70,6 +70,7 @@ Vibe Arcade 是 AI 遊戲的街機廳：一份人工整理的瀏覽器遊戲索�
 | [**Musk vs Musk**](https://vibe.wiz.games/games/musk-vs-musk?lang=zh-TW)<br>投放汽車、配對火箭，在整個帝國撞上天花板之前，試著收購你自己。 | [@RiggedToday](https://x.com/RiggedToday) | 解謎與玩具 | OpenAI Codex + OpenAI ImageGen | [遊玩](https://rigged.today/games/musk-vs-musk#play) · [原文](https://x.com/i/status/2130852552988397670) |
 | [**Train Your Replacement**](https://vibe.wiz.games/games/train-your-replacement?lang=zh-TW)<br>先教辦公室機器人練會你的簽名，然後趁它簽下你的辭呈之前，把加薪通知悄悄塞到它的筆下。 | [@RiggedToday](https://x.com/RiggedToday) | 劇情與模擬 | OpenAI Codex | [遊玩](https://rigged.today/games/train-your-replacement#play) · [原文](https://x.com/i/status/2132059346540609814) |
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=zh-TW)<br>受印尼群島的文化與視覺風格啟發的街機風格遊戲。 | [@abusofianid](https://x.com/abusofianid) | 探索 | Gemini + ChatGPT | [原始碼](https://github.com/abusofianid/game-wave-rider-nusantara) · [原文](https://x.com/i/status/2121088313658572857) |
+| [**WordJump**](https://vibe.wiz.games/games/wordjump?lang=zh-TW)<br>免費的每日單字階梯：每次只改變一個字母，以盡可能少的步數，從起始單字一路變到目標單字。 | [@mon_YST](https://x.com/mon_YST) | 解謎與玩具 | WorkBuddy (AI coding agent) — code written + AI under my direction + reviewed + tested by me | [遊玩](https://wordjump.fun/) · [原文](https://x.com/i/status/2135930664071643315) |
 <!-- games:end -->
 
 ## 收錄標準

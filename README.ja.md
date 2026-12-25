@@ -70,6 +70,7 @@ Vibe Arcade は AI でつくったゲームのアーケードです。主に AI 
 | [**Musk vs Musk**](https://vibe.wiz.games/games/musk-vs-musk?lang=ja)<br>車を落とし、ロケットをマッチさせて、帝国全体が天井にぶつかる前に自分自身を買収しよう。 | [@RiggedToday](https://x.com/RiggedToday) | パズル・おもちゃ | OpenAI Codex + OpenAI ImageGen | [プレイ](https://rigged.today/games/musk-vs-musk#play) · [投稿](https://x.com/i/status/2130852552988397670) |
 | [**Train Your Replacement**](https://vibe.wiz.games/games/train-your-replacement?lang=ja)<br>オフィスのボットにあなたのサインを教えたら、辞表にサインされる前に、昇給通知をそのペンの下へすべり込ませよう。 | [@RiggedToday](https://x.com/RiggedToday) | ストーリー・シム | OpenAI Codex | [プレイ](https://rigged.today/games/train-your-replacement#play) · [投稿](https://x.com/i/status/2132059346540609814) |
 | [**Wave Rider Nusantara**](https://vibe.wiz.games/games/wave-rider-nusantara?lang=ja)<br>インドネシア群島の文化とビジュアルアイデンティティからインスピレーションを得た、アーケード風のゲーム。 | [@abusofianid](https://x.com/abusofianid) | 探索 | Gemini + ChatGPT | [ソース](https://github.com/abusofianid/game-wave-rider-nusantara) · [投稿](https://x.com/i/status/2121088313658572857) |
+| [**WordJump**](https://vibe.wiz.games/games/wordjump?lang=ja)<br>無料の毎日ワードラダー：一度に一文字ずつ変えて、できるだけ少ない手数で開始単語から目標単語へ登っていこう。 | [@mon_YST](https://x.com/mon_YST) | パズル・おもちゃ | WorkBuddy (AI coding agent) — code written + AI under my direction + reviewed + tested by me | [プレイ](https://wordjump.fun/) · [投稿](https://x.com/i/status/2135930664071643315) |
 <!-- games:end -->
 
 ## 掲載の基準

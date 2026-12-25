@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "wordjump",
+	"name": "WordJump",
+	"creator": "mon_YST",
+	"genre": "Puzzle & toys",
+	"link": {
+		"type": "play",
+		"url": "https://wordjump.fun/"
+	},
+	"post": "2135930664071643315",
+	"likes": 0,
+	"model": "WorkBuddy (AI coding agent) — code written + AI under my direction + reviewed + tested by me",
+	"cover": "wordjump.webp",
+	"summary": {
+		"en": "Free daily word ladder: change one letter at a time to climb from the start word to the target word in as few steps as you can.",
+		"zh-CN": "免费的每日单词阶梯：每次只改变一个字母，以尽可能少的步数，从起始单词一路变到目标单词。",
+		"zh-TW": "免費的每日單字階梯：每次只改變一個字母，以盡可能少的步數，從起始單字一路變到目標單字。",
+		"ja": "無料の毎日ワードラダー：一度に一文字ずつ変えて、できるだけ少ない手数で開始単語から目標単語へ登っていこう。",
+		"ko": "무료 일일 단어 사다리 게임: 한 번에 한 글자씩 바꾸며 시작 단어에서 목표 단어까지 최소한의 단계로 올라가세요.",
+		"es": "Escalera de palabras diaria y gratuita: cambia una letra a la vez para llegar de la palabra inicial a la palabra objetivo en el menor número de pasos posible.",
+		"fr": "Échelle de mots quotidienne et gratuite : change une lettre à la fois pour passer du mot de départ au mot cible en un minimum d'étapes.",
+		"de": "Kostenloses tägliches Wortleiter-Rätsel: Ändere jeweils einen Buchstaben, um mit möglichst wenigen Schritten vom Startwort zum Zielwort zu gelangen.",
+		"pt-BR": "Escada de palavras diária e gratuita: troque uma letra por vez para ir da palavra inicial até a palavra-alvo no menor número de passos possível.",
+		"ru": "Бесплатная ежедневная головоломка «Словесная лестница»: меняйте по одной букве за раз, чтобы добраться от начального слова до целевого как можно быстрее."
+	},
+	"added": "2026-12-25"
+}
