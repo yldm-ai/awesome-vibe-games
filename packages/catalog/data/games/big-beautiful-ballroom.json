@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "big-beautiful-ballroom",
+	"name": "Big Beautiful Ballroom",
+	"creator": "RiggedToday",
+	"genre": "Action",
+	"link": {
+		"type": "play",
+		"url": "https://rigged.today/games/big-beautiful-ballroom#play"
+	},
+	"post": "2131172698332217504",
+	"likes": 0,
+	"model": "OpenAI Codex",
+	"cover": "big-beautiful-ballroom.webp",
+	"summary": {
+		"en": "Get Trump and the donor in the same photo and leave the public out of it.",
+		"zh-CN": "让Trump和捐款人同框拍照，把公众排除在外。",
+		"zh-TW": "讓Trump和金主同框拍照，把民眾排除在外。",
+		"ja": "Trumpと献金者を同じ写真に収め、一般市民は締め出そう。",
+		"ko": "Trump와 기부자를 같은 사진에 담고, 대중은 빼놓으세요.",
+		"es": "Consigue que Trump y el donante salgan en la misma foto y deja fuera al público.",
+		"fr": "Faites figurer Trump et le donateur sur la même photo, sans le public.",
+		"de": "Bring Trump und den Spender auf dasselbe Foto und lass die Öffentlichkeit draußen.",
+		"pt-BR": "Coloque Trump e o doador na mesma foto e deixe o público de fora.",
+		"ru": "Сделайте так, чтобы Trump и донор попали на одно фото, а публика осталась за кадром."
+	},
+	"added": "2026-12-25"
+}
