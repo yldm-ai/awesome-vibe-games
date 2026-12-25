@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "word-ladder-game",
+	"name": "Word Ladder Game",
+	"creator": "playcraftlabhq",
+	"genre": "Puzzle & toys",
+	"link": {
+		"type": "play",
+		"url": "https://getwordladder.com/"
+	},
+	"post": "2132495377740038492",
+	"likes": 0,
+	"model": "Claude Opus + GPT",
+	"cover": "word-ladder-game.webp",
+	"summary": {
+		"en": "Daily Lewis Carroll Word Ladder and 79,648-word ENABLE2K Word Chain puzzle with tactile 3D tiles and BFS shortest-path solver.",
+		"zh-CN": "每日刘易斯·卡罗尔单词阶梯谜题，以及包含79,648个单词的ENABLE2K单词链谜题，配有可触摸的3D方块和BFS最短路径求解器。",
+		"zh-TW": "每日路易斯·卡洛爾單詞階梯謎題，以及包含79,648個單字的ENABLE2K單字鏈謎題，配有有觸感的3D方塊和BFS最短路徑求解器。",
+		"ja": "毎日更新のルイス・キャロル式ワードラダーパズルと、79,648語を収録したENABLE2Kワードチェーンパズル。触感のある立体タイルとBFSによる最短経路ソルバーを備えています。",
+		"ko": "매일 제공되는 루이스 캐럴 워드 래더 퍼즐과 79,648개 단어의 ENABLE2K 단어 사슬 퍼즐. 입체감 있는 3D 타일과 BFS 최단 경로 솔버를 갖추고 있습니다.",
+		"es": "Rompecabezas diario Word Ladder de Lewis Carroll y puzle de cadena de palabras ENABLE2K con 79.648 palabras, con fichas 3D táctiles y un solucionador de ruta más corta BFS.",
+		"fr": "Puzzle quotidien « Word Ladder » de Lewis Carroll et puzzle de chaîne de mots ENABLE2K de 79 648 mots, avec des tuiles 3D tactiles et un solveur de chemin le plus court BFS.",
+		"de": "Tägliches Word-Ladder-Rätsel nach Lewis Carroll und ENABLE2K-Wortkettenrätsel mit 79.648 Wörtern, mit taktilen 3D-Kacheln und einem BFS-Solver für den kürzesten Pfad.",
+		"pt-BR": "Quebra-cabeça diário Word Ladder de Lewis Carroll e quebra-cabeça de cadeia de palavras ENABLE2K com 79.648 palavras, com peças 3D táteis e um solucionador de menor caminho BFS.",
+		"ru": "Ежедневная головоломка «Словесная лестница» Льюиса Кэрролла и головоломка-цепочка слов ENABLE2K на 79 648 слов с тактильными 3D-плитками и поиском кратчайшего пути BFS."
+	},
+	"added": "2026-12-25"
+}
