@@ -1,6 +1,6 @@
 name: Likes
 
-# Refreshes the like count of every game from its post on X once a week, rotates the week's picks to the games that gained the most likes (apps/web/scripts/rotate-picks.ts), and lands the new counts through one pull request from bot/likes, which merges itself once CI passes and deploys the site (.github/scripts/merge-when-green.sh). The counts are a snapshot shown as such ("likes on X"); this keeps the snapshot from going stale without anyone remembering to. When a count changes, the site's "last updated" day moves to the day of the run.
+# Refreshes the like count of every game from its post on X once a week, rotates the week's picks to the games that gained the most likes (apps/web/scripts/rotate-picks.ts), and lands the new counts through one pull request from bot/likes, which merges itself and deploys the site (.github/scripts/merge-when-green.sh). The counts are a snapshot shown as such ("likes on X"); this keeps the snapshot from going stale without anyone remembering to. When a count changes, the site's "last updated" day moves to the day of the run.
 on:
   schedule:
     - cron: '41 4 * * 1'
@@ -66,7 +66,7 @@ jobs:
             grep '^picks' "$RUNNER_TEMP/likes.log" || true
             echo '```'
             echo
-            echo "It merges itself once CI passes."
+            echo "Typecheck and tests passed on it before this was opened; it merges itself."
             echo
             echo "## Screenshots"
             echo

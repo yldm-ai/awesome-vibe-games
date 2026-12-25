@@ -86,7 +86,7 @@ Any model and any engine count. Like counts are a snapshot taken when the entry 
 - Open the [Submit a game](https://github.com/yldm-tech/awesome-vibe-games/issues/new?template=submit-game.yml) issue form. It asks for the game's name, the creator's X handle, the post, the link, the genre, the model and one line of description in English. You do not have to be the creator.
 - Or post the game on X with a playable link and tag [@suzukaze_haduki](https://x.com/suzukaze_haduki).
 
-The [submissions workflow](.github/workflows/submissions.yml) lists the game within a few minutes, with no one in the loop. It checks that the post exists and was made by the creator, that a play or source link answers and that the game is not listed yet; then it takes the cover, a clip and the creator's avatar from the post, opens a pull request that closes the issue, merges it once CI passes and deploys the site. If something is wrong it says so on the issue, and editing the issue tries again. The summary goes up in English, which the other languages show until they are translated. A pull request that adds the game file yourself is also welcome. A GitHub account younger than seven days, a submitter with three submissions already waiting and anyone on [the blocklist](.github/submission-blocklist.txt) are not listed automatically. When the repository has a model API key (`EVERYAPI_API_KEY`), the bot also translates the summary into the other nine languages and refuses a submission that is clearly spam or abusive.
+The [submissions workflow](.github/workflows/submissions.yml) lists the game within a few minutes, with no one in the loop. It checks that the post exists and was made by the creator, that a play or source link answers and that the game is not listed yet; then it takes the cover, a clip and the creator's avatar from the post, opens a pull request that closes the issue, merges it and deploys the site. If something is wrong it says so on the issue, and editing the issue tries again. The summary goes up in English, which the other languages show until they are translated. A pull request that adds the game file yourself is also welcome. A GitHub account younger than seven days, a submitter with three submissions already waiting and anyone on [the blocklist](.github/submission-blocklist.txt) are not listed automatically. When the repository has a model API key (`EVERYAPI_API_KEY`), the bot also translates the summary into the other nine languages and refuses a submission that is clearly spam or abusive.
 
 ## Game file format
 
@@ -191,13 +191,13 @@ packages/catalog/          @vibe-arcade/catalog: the data and everything derived
 .github/
   ISSUE_TEMPLATE/          the Submit a game form
   workflows/ci.yml         typecheck, test and build on every pull request and on main
-  workflows/deploy.yml     deploy main to Cloudflare Workers once CI has passed on it
+  workflows/deploy.yml     deploy every push to main to Cloudflare Workers
   workflows/links.yml      daily check of every game link, with a pull request to mark a game whose link stays dead
   workflows/uptime.yml     every half hour, check the live site answers; failing bots and checks keep an alert issue open
   workflows/deps.yml       weekly dependency update within ranges; Dependabot keeps the Actions current
 ```
 
-The daily [link check](.github/workflows/links.yml) requests each game's play or source link. A link that does not answer is listed in one issue titled "Dead game links", which counts the checks in a row that found it dead. After three, the game is marked as down (`down` in its file), so a host that is out for a day never marks anything; when a marked game's link answers again, the mark comes off. Each change lands through a pull request that merges itself once CI passes and deploys the site. A game that has only moved is fixed by correcting its `link.url`; the mark comes off at the next check.
+The daily [link check](.github/workflows/links.yml) requests each game's play or source link. A link that does not answer is listed in one issue titled "Dead game links", which counts the checks in a row that found it dead. After three, the game is marked as down (`down` in its file), so a host that is out for a day never marks anything; when a marked game's link answers again, the mark comes off. Each change lands through a pull request that merges itself and deploys the site. A game that has only moved is fixed by correcting its `link.url`; the mark comes off at the next check.
 
 ## Development
 
@@ -225,7 +225,7 @@ pnpm --filter @vibe-arcade/web readme   # redraw the list of games in the README
 
 ## Deployment
 
-The site runs on Cloudflare Workers. Every push to `main` that passes CI is deployed by [`deploy.yml`](.github/workflows/deploy.yml), which needs the repository secret `CLOUDFLARE_API_TOKEN` (a Cloudflare API token with the "Edit Cloudflare Workers" permissions). To deploy by hand:
+The site runs on Cloudflare Workers. Every push to `main` is deployed by [`deploy.yml`](.github/workflows/deploy.yml), which needs the repository secret `CLOUDFLARE_API_TOKEN` (a Cloudflare API token with the "Edit Cloudflare Workers" permissions). To deploy by hand:
 
 ```sh
 pnpm run deploy

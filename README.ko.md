@@ -86,7 +86,7 @@ Vibe Arcade는 AI로 만든 게임의 오락실입니다. 주로 AI 모델에 �
 - [Submit a game](https://github.com/yldm-tech/awesome-vibe-games/issues/new?template=submit-game.yml) 이슈 양식을 여세요. 게임 이름, 제작자의 X 핸들, 게시물, 링크, 장르, 모델, 영어로 쓴 한 줄 설명을 입력합니다. 제작자 본인이 아니어도 됩니다.
 - 또는 플레이할 수 있는 링크와 함께 게임을 X에 올리고 [@suzukaze_haduki](https://x.com/suzukaze_haduki)를 태그하세요.
 
-[제출 워크플로](.github/workflows/submissions.yml)가 사람의 개입 없이 몇 분 안에 게임을 등재합니다. 게시물이 존재하고 제작자 본인이 올린 것인지, 플레이 또는 소스 링크가 응답하는지, 아직 등재되지 않은 게임인지 확인한 뒤 게시물에서 커버, 클립, 제작자 아바타를 가져오고, 이슈를 닫는 풀 리퀘스트를 열어 CI가 통과하면 병합하고 사이트를 배포합니다. 문제가 있으면 이슈에 알리고, 이슈를 수정하면 다시 시도합니다. 요약은 먼저 영어로 올라가며, 번역되기 전까지 다른 언어에서도 영어가 표시됩니다. 게임 파일을 직접 추가하는 pull request도 환영합니다.만든 지 7일이 안 된 GitHub 계정, 이미 제출 세 건이 대기 중인 제출자, [차단 목록](.github/submission-blocklist.txt)에 있는 사람은 자동으로 등재되지 않습니다. 저장소에 모델 API 키(`EVERYAPI_API_KEY`)가 설정되어 있으면 봇이 요약을 나머지 9개 언어로 번역하고, 명백한 스팸이나 악의적인 제출은 거절합니다.
+[제출 워크플로](.github/workflows/submissions.yml)가 사람의 개입 없이 몇 분 안에 게임을 등재합니다. 게시물이 존재하고 제작자 본인이 올린 것인지, 플레이 또는 소스 링크가 응답하는지, 아직 등재되지 않은 게임인지 확인한 뒤 게시물에서 커버, 클립, 제작자 아바타를 가져오고, 이슈를 닫는 풀 리퀘스트를 열어 병합하고 사이트를 배포합니다. 문제가 있으면 이슈에 알리고, 이슈를 수정하면 다시 시도합니다. 요약은 먼저 영어로 올라가며, 번역되기 전까지 다른 언어에서도 영어가 표시됩니다. 게임 파일을 직접 추가하는 pull request도 환영합니다.만든 지 7일이 안 된 GitHub 계정, 이미 제출 세 건이 대기 중인 제출자, [차단 목록](.github/submission-blocklist.txt)에 있는 사람은 자동으로 등재되지 않습니다. 저장소에 모델 API 키(`EVERYAPI_API_KEY`)가 설정되어 있으면 봇이 요약을 나머지 9개 언어로 번역하고, 명백한 스팸이나 악의적인 제출은 거절합니다.
 
 ## 게임 파일 형식
 
@@ -191,13 +191,13 @@ packages/catalog/          @vibe-arcade/catalog: 데이터와 거기서 파생�
 .github/
   ISSUE_TEMPLATE/          Submit a game 양식
   workflows/ci.yml         모든 pull request와 main에서 타입 검사, 테스트, 빌드
-  workflows/deploy.yml     main에서 CI가 통과하면 Cloudflare Workers에 배포
+  workflows/deploy.yml     main에 푸시할 때마다 Cloudflare Workers에 배포
   workflows/links.yml      모든 게임 링크를 매일 검사하고, 계속 끊겨 있는 게임을 표시하는 풀 리퀘스트를 생성
   workflows/uptime.yml     30분마다 운영 사이트를 확인. 봇이나 확인이 실패하는 동안 알림 이슈를 열어 둠
   workflows/deps.yml       매주 버전 범위 안에서 의존성 업데이트. GitHub Actions 버전은 Dependabot이 관리
 ```
 
-매일 실행되는 [링크 검사](.github/workflows/links.yml)는 각 게임의 플레이 또는 소스 링크에 요청을 보냅니다. 응답하지 않는 링크는 "Dead game links"라는 제목의 이슈 하나에 실리고, 몇 번 연속으로 끊겨 있었는지도 그곳에 기록됩니다. 세 번 연속이면 게임이 링크 끊김으로 표시되며(파일의 `down`), 호스트가 하루 내려간 정도로는 표시되지 않습니다. 표시된 게임의 링크가 다시 응답하면 표시가 지워집니다. 모든 변경은 풀 리퀘스트로 반영되며, CI가 통과하면 자동으로 병합되고 사이트가 배포됩니다. 게임이 주소만 옮겼다면 `link.url`을 고치면 다음 검사에서 표시가 지워집니다.
+매일 실행되는 [링크 검사](.github/workflows/links.yml)는 각 게임의 플레이 또는 소스 링크에 요청을 보냅니다. 응답하지 않는 링크는 "Dead game links"라는 제목의 이슈 하나에 실리고, 몇 번 연속으로 끊겨 있었는지도 그곳에 기록됩니다. 세 번 연속이면 게임이 링크 끊김으로 표시되며(파일의 `down`), 호스트가 하루 내려간 정도로는 표시되지 않습니다. 표시된 게임의 링크가 다시 응답하면 표시가 지워집니다. 모든 변경은 풀 리퀘스트로 반영되며, 자동으로 병합되고 사이트가 배포됩니다. 게임이 주소만 옮겼다면 `link.url`을 고치면 다음 검사에서 표시가 지워집니다.
 
 ## 개발
 
@@ -225,7 +225,7 @@ pnpm --filter @vibe-arcade/web readme   # 데이터로 각 README의 게임 목�
 
 ## 배포
 
-사이트는 Cloudflare Workers에서 실행됩니다. `main`에 푸시하고 CI가 통과하면 [`deploy.yml`](.github/workflows/deploy.yml)이 자동으로 배포하며, 저장소 시크릿 `CLOUDFLARE_API_TOKEN`("Cloudflare Workers 편집" 권한이 있는 Cloudflare API 토큰)이 필요합니다. 직접 배포하려면:
+사이트는 Cloudflare Workers에서 실행됩니다. `main`에 푸시하면 [`deploy.yml`](.github/workflows/deploy.yml)이 자동으로 배포하며, 저장소 시크릿 `CLOUDFLARE_API_TOKEN`("Cloudflare Workers 편집" 권한이 있는 Cloudflare API 토큰)이 필요합니다. 직접 배포하려면:
 
 ```sh
 pnpm run deploy

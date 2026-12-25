@@ -1,6 +1,6 @@
 name: Links
 
-# Requests every game's play or source link once a day. A link that does not answer is reported in the run summary and in one issue titled "Dead game links", which counts the checks in a row that found it dead. After three, the run marks the game as down ("down" in its file), and takes the mark off when the link answers again, each through a pull request that merges itself once CI passes and deploys the site (.github/scripts/merge-when-green.sh). It never runs on pull requests.
+# Requests every game's play or source link once a day. A link that does not answer is reported in the run summary and in one issue titled "Dead game links", which counts the checks in a row that found it dead. After three, the run marks the game as down ("down" in its file), and takes the mark off when the link answers again, each through a pull request that merges itself and deploys the site (.github/scripts/merge-when-green.sh). It never runs on pull requests.
 on:
   schedule:
     - cron: '17 5 * * *'

@@ -1,10 +1,8 @@
 name: Deploy
 
-# Deploys main to Cloudflare Workers (vibe.wiz.games) once CI has passed on it, so a merged pull request, a person's or a bot's, reaches the site without anyone running wrangler. It needs the repository secret CLOUDFLARE_API_TOKEN: a Cloudflare API token with the "Edit Cloudflare Workers" permissions on the account named in apps/web/wrangler.jsonc.
+# Deploys every push to main to Cloudflare Workers (vibe.wiz.games) without waiting for CI, so a merged pull request, a person's or a bot's (.github/scripts/merge-when-green.sh starts this workflow by hand), reaches the site without anyone running wrangler. It needs the repository secret CLOUDFLARE_API_TOKEN: a Cloudflare API token with the "Edit Cloudflare Workers" permissions on the account named in apps/web/wrangler.jsonc.
 on:
-  workflow_run:
-    workflows: [CI]
-    types: [completed]
+  push:
     branches: [main]
   workflow_dispatch:
 
@@ -23,18 +21,13 @@ env:
 
 jobs:
   deploy:
-    # A CI run that failed, or ran for something other than a push to main (a bot's branch), deploys nothing.
-    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment:
       name: production
       url: https://vibe.wiz.games
     steps:
-      # The commit CI passed on, not whatever main is by now.
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       # After the checkout, so the alert step below has its script even when this fails.
       - name: Check the token is set
         env:

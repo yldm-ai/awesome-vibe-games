@@ -86,7 +86,7 @@ Vibe Arcade 是 AI 遊戲的街機廳：一份人工整理的瀏覽器遊戲索�
 - 填寫 [Submit a game](https://github.com/yldm-tech/awesome-vibe-games/issues/new?template=submit-game.yml) issue 表單。表單需要遊戲名稱、作者的 X 帳號、貼文、連結、類型、模型和一句英文簡介。提交者不必是作者本人。
 - 或者把遊戲連同可玩的連結發到 X 上，並標記 [@suzukaze_haduki](https://x.com/suzukaze_haduki)。
 
-[投稿工作流程](.github/workflows/submissions.yml)會在幾分鐘內自動上架遊戲，全程無人值守。它會檢查貼文是否存在、是否由作者本人發布，遊玩或原始碼連結能否開啟，遊戲是否已收錄；然後從貼文取封面、短片和作者頭像，開一個關閉該 issue 的 PR，CI 通過後自動合併並部署網站。如果有問題，它會在 issue 裡說明，編輯 issue 就會重試。簡介先以英文上線，其他語言在翻譯前顯示英文。也歡迎直接發 pull request 新增遊戲檔案。註冊未滿七天的 GitHub 帳號、已有三份投稿待處理的提交者，以及[封鎖名單](.github/submission-blocklist.txt)上的人，都不會被自動收錄。儲存庫設定了模型 API key（`EVERYAPI_API_KEY`）時，機器人還會把簡介翻譯成另外九種語言，並拒絕明顯是垃圾或惡意內容的投稿。
+[投稿工作流程](.github/workflows/submissions.yml)會在幾分鐘內自動上架遊戲，全程無人值守。它會檢查貼文是否存在、是否由作者本人發布，遊玩或原始碼連結能否開啟，遊戲是否已收錄；然後從貼文取封面、短片和作者頭像，開一個關閉該 issue 的 PR，自動合併並部署網站。如果有問題，它會在 issue 裡說明，編輯 issue 就會重試。簡介先以英文上線，其他語言在翻譯前顯示英文。也歡迎直接發 pull request 新增遊戲檔案。註冊未滿七天的 GitHub 帳號、已有三份投稿待處理的提交者，以及[封鎖名單](.github/submission-blocklist.txt)上的人，都不會被自動收錄。儲存庫設定了模型 API key（`EVERYAPI_API_KEY`）時，機器人還會把簡介翻譯成另外九種語言，並拒絕明顯是垃圾或惡意內容的投稿。
 
 ## 遊戲檔案格式
 
@@ -191,13 +191,13 @@ packages/catalog/          @vibe-arcade/catalog：資料以及由它衍生的一
 .github/
   ISSUE_TEMPLATE/          Submit a game 表單
   workflows/ci.yml         在每個 pull request 和 main 上做型別檢查、測試和建置
-  workflows/deploy.yml     main 上 CI 通過後部署到 Cloudflare Workers
+  workflows/deploy.yml     每次推送到 main 後部署到 Cloudflare Workers
   workflows/links.yml      每天檢查所有遊戲連結，連結持續失效的遊戲會收到一個標記用的 PR
   workflows/uptime.yml     每半小時檢查線上網站；機器人或檢查失敗時會保持一個提醒 issue 開著
   workflows/deps.yml       每週在版本範圍內更新依賴；GitHub Actions 的版本由 Dependabot 維護
 ```
 
-每天的[連結檢查](.github/workflows/links.yml)會請求每款遊戲的遊玩或原始碼連結。不再回應的連結會列在一個標題為「Dead game links」的 issue 裡，issue 同時記錄它連續多少次檢查都失效。連續三次之後，遊戲會被標記為連結失效（遊戲檔案裡的 `down`），所以主機只當機一天不會觸發標記；被標記的遊戲連結恢復回應後，標記會被移除。每次變更都透過一個 PR 落地，CI 通過後自動合併並部署網站。如果遊戲只是換了位址，改正它的 `link.url` 即可，下次檢查時標記會自動移除。
+每天的[連結檢查](.github/workflows/links.yml)會請求每款遊戲的遊玩或原始碼連結。不再回應的連結會列在一個標題為「Dead game links」的 issue 裡，issue 同時記錄它連續多少次檢查都失效。連續三次之後，遊戲會被標記為連結失效（遊戲檔案裡的 `down`），所以主機只當機一天不會觸發標記；被標記的遊戲連結恢復回應後，標記會被移除。每次變更都透過一個 PR 落地，自動合併並部署網站。如果遊戲只是換了位址，改正它的 `link.url` 即可，下次檢查時標記會自動移除。
 
 ## 開發
 
@@ -225,7 +225,7 @@ pnpm --filter @vibe-arcade/web readme   # 依資料重新產生各 README 裡的
 
 ## 部署
 
-網站執行在 Cloudflare Workers 上。每次推送到 `main` 且 CI 通過後，由 [`deploy.yml`](.github/workflows/deploy.yml) 自動部署，它需要儲存庫 secret `CLOUDFLARE_API_TOKEN`（一個帶「編輯 Cloudflare Workers」權限的 Cloudflare API token）。手動部署：
+網站執行在 Cloudflare Workers 上。每次推送到 `main` 後，由 [`deploy.yml`](.github/workflows/deploy.yml) 自動部署，它需要儲存庫 secret `CLOUDFLARE_API_TOKEN`（一個帶「編輯 Cloudflare Workers」權限的 Cloudflare API token）。手動部署：
 
 ```sh
 pnpm run deploy

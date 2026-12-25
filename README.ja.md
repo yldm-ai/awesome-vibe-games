@@ -86,7 +86,7 @@ Vibe Arcade は AI でつくったゲームのアーケードです。主に AI 
 - [Submit a game](https://github.com/yldm-tech/awesome-vibe-games/issues/new?template=submit-game.yml) の issue フォームを開いてください。ゲーム名、作者の X ハンドル、投稿、リンク、ジャンル、モデル、英語での一行説明を入力します。作者本人でなくてもかまいません。
 - または、遊べるリンクを付けてゲームを X に投稿し、[@suzukaze_haduki](https://x.com/suzukaze_haduki) をタグ付けしてください。
 
-[投稿ワークフロー](.github/workflows/submissions.yml)が、人の手を介さず数分でゲームを掲載します。投稿が存在し作者本人のものか、プレイ用またはソースのリンクが応答するか、まだ掲載されていないかを確かめたうえで、投稿からカバー、クリップ、作者のアバターを取り、issue を閉じるプルリクエストを開き、CI が通ればマージしてサイトをデプロイします。問題があれば issue にその旨を書き込み、issue を編集すると再試行します。概要はまず英語で載り、翻訳されるまで他の言語でも英語が表示されます。ゲームのファイルを自分で追加する pull request も歓迎します。作成から 7 日未満の GitHub アカウント、すでに 3 件の投稿が保留中の投稿者、[ブロックリスト](.github/submission-blocklist.txt)に載っている人は自動では掲載されません。リポジトリにモデル API のキー（`EVERYAPI_API_KEY`）が設定されていれば、ボットは概要をほかの 9 言語に翻訳し、明らかなスパムや悪質な投稿を断ります。
+[投稿ワークフロー](.github/workflows/submissions.yml)が、人の手を介さず数分でゲームを掲載します。投稿が存在し作者本人のものか、プレイ用またはソースのリンクが応答するか、まだ掲載されていないかを確かめたうえで、投稿からカバー、クリップ、作者のアバターを取り、issue を閉じるプルリクエストを開き、マージしてサイトをデプロイします。問題があれば issue にその旨を書き込み、issue を編集すると再試行します。概要はまず英語で載り、翻訳されるまで他の言語でも英語が表示されます。ゲームのファイルを自分で追加する pull request も歓迎します。作成から 7 日未満の GitHub アカウント、すでに 3 件の投稿が保留中の投稿者、[ブロックリスト](.github/submission-blocklist.txt)に載っている人は自動では掲載されません。リポジトリにモデル API のキー（`EVERYAPI_API_KEY`）が設定されていれば、ボットは概要をほかの 9 言語に翻訳し、明らかなスパムや悪質な投稿を断ります。
 
 ## ゲームファイルの形式
 
@@ -191,13 +191,13 @@ packages/catalog/          @vibe-arcade/catalog：データと、そこから導
 .github/
   ISSUE_TEMPLATE/          Submit a game フォーム
   workflows/ci.yml         すべての pull request と main で型チェック、テスト、ビルド
-  workflows/deploy.yml     main で CI が通ったら Cloudflare Workers にデプロイ
+  workflows/deploy.yml     main へのプッシュごとに Cloudflare Workers にデプロイ
   workflows/links.yml      全ゲームのリンクを毎日チェックし、切れたままのゲームをマークするプルリクエストを出す
   workflows/uptime.yml     30 分ごとに公開サイトを確認。ボットや確認が失敗しているあいだはアラートの issue を開いたままにする
   workflows/deps.yml       毎週、バージョン範囲内で依存関係を更新。GitHub Actions は Dependabot が更新
 ```
 
-毎日の[リンクチェック](.github/workflows/links.yml)は、各ゲームのプレイ用またはソースのリンクにリクエストを送ります。応答しないリンクは「Dead game links」というタイトルの 1 つの issue に載り、連続して何回切れていたかもそこに記録されます。3 回続くとゲームはリンク切れとしてマークされ（ファイルの `down`）、ホストが 1 日落ちただけではマークされません。マークされたゲームのリンクが再び応答すれば、マークは外れます。どの変更もプルリクエストを通じて反映され、CI が通れば自動でマージされてサイトがデプロイされます。ゲームが移転しただけなら `link.url` を直せば、次のチェックでマークが外れます。
+毎日の[リンクチェック](.github/workflows/links.yml)は、各ゲームのプレイ用またはソースのリンクにリクエストを送ります。応答しないリンクは「Dead game links」というタイトルの 1 つの issue に載り、連続して何回切れていたかもそこに記録されます。3 回続くとゲームはリンク切れとしてマークされ（ファイルの `down`）、ホストが 1 日落ちただけではマークされません。マークされたゲームのリンクが再び応答すれば、マークは外れます。どの変更もプルリクエストを通じて反映され、自動でマージされてサイトがデプロイされます。ゲームが移転しただけなら `link.url` を直せば、次のチェックでマークが外れます。
 
 ## 開発
 
@@ -225,7 +225,7 @@ pnpm --filter @vibe-arcade/web readme   # 各 README のゲーム一覧をデー
 
 ## デプロイ
 
-サイトは Cloudflare Workers で動いています。`main` へのプッシュは CI が通ると [`deploy.yml`](.github/workflows/deploy.yml) が自動でデプロイします。これにはリポジトリシークレット `CLOUDFLARE_API_TOKEN`（「Cloudflare Workers の編集」権限を持つ Cloudflare API トークン）が必要です。手でデプロイするには:
+サイトは Cloudflare Workers で動いています。`main` へのプッシュは [`deploy.yml`](.github/workflows/deploy.yml) が自動でデプロイします。これにはリポジトリシークレット `CLOUDFLARE_API_TOKEN`（「Cloudflare Workers の編集」権限を持つ Cloudflare API トークン）が必要です。手でデプロイするには:
 
 ```sh
 pnpm run deploy
