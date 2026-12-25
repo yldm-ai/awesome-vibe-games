@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "play-size-comparison",
+	"name": "Play Size Comparison",
+	"creator": "playcraftlabhq",
+	"genre": "Puzzle & toys",
+	"link": {
+		"type": "play",
+		"url": "https://playsizecomparison.com/"
+	},
+	"post": "2128346787660595275",
+	"likes": 0,
+	"model": "Gemini + Codex",
+	"cover": "play-size-comparison.webp",
+	"summary": {
+		"en": "3D real-world scale & Fermi estimation browser game plus equal-area (LAEA) country size comparison across 269 calibrated objects and countries.",
+		"zh-CN": "3D 真实尺度与费米估算浏览器游戏，并提供等面积（LAEA）国家面积对比，涵盖 269 个校准对象与国家。",
+		"zh-TW": "3D 真實尺度與費米估算瀏覽器遊戲，並提供等面積（LAEA）國家面積比較，涵蓋 269 個校準物件與國家。",
+		"ja": "3D の実世界スケールとフェルミ推定を楽しむブラウザゲーム。正積図法（LAEA）による国の面積比較も含み、269 の校正済みオブジェクトと国を収録。",
+		"ko": "3D 실제 크기 감각과 페르미 추정을 다루는 브라우저 게임이며, 등면적(LAEA) 국가 면적 비교 기능을 포함해 269개의 보정된 대상과 국가를 다룹니다.",
+		"es": "Juego de navegador 3D sobre escala del mundo real y estimación de Fermi, además de una comparación de tamaños de países con áreas iguales (LAEA) que abarca 269 objetos y países calibrados.",
+		"fr": "Jeu navigateur 3D sur les échelles du monde réel et l'estimation de Fermi, plus une comparaison des superficies des pays en aires égales (LAEA) portant sur 269 objets et pays calibrés.",
+		"de": "3D-Browserspiel zu realen Größenverhältnissen und Fermi-Schätzungen sowie ein flächentreuer (LAEA) Ländergrößenvergleich mit 269 kalibrierten Objekten und Ländern.",
+		"pt-BR": "Jogo de navegador 3D sobre escala do mundo real e estimativa de Fermi, com comparação de tamanho de países em áreas iguais (LAEA) abrangendo 269 objetos e países calibrados.",
+		"ru": "3D-браузерная игра о реальных масштабах и оценках Ферми с сравнением размеров стран в равновеликой проекции (LAEA) по 269 откалиброванным объектам и странам."
+	},
+	"added": "2026-12-25"
+}
