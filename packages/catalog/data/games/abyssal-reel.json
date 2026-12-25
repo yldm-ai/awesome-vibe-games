@@ -1,0 +1,19 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "abyssal-reel",
+	"name": "Abyssal Reel",
+	"creator": "shihebamrii",
+	"genre": "Action",
+	"link": {
+		"type": "play",
+		"url": "https://playgama.ai/play/2hxljx2yoh3ug6"
+	},
+	"post": "2133695143693693380",
+	"likes": 0,
+	"model": "Gemini",
+	"cover": "abyssal-reel.webp",
+	"summary": {
+		"en": "Cast past ocean hazards, reel up 16 marine species across 4 sea zones, upgrade 6 vessels, and unlock Endless Abyss mode."
+	},
+	"added": "2026-12-25"
+}
