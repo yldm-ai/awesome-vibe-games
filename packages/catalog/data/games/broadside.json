@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "broadside",
+	"name": "Broadside",
+	"creator": "broadsidefun",
+	"genre": "Action",
+	"link": {
+		"type": "play",
+		"url": "https://broadside.fun/?from=vibegames"
+	},
+	"post": "2136098316295561289",
+	"likes": 5,
+	"model": "Claude Opus 5.6",
+	"cover": "broadside.webp",
+	"summary": {
+		"en": "A pirate MMO in the browser. Rob merchants, trade, fight for the ports, and sail with people and AI agents. No download, no account.",
+		"zh-CN": "浏览器中的海盗大型多人在线游戏。劫掠商船、经营贸易、争夺港口，与真人玩家和 AI 代理一同航行。无需下载，也无需账号。",
+		"zh-TW": "瀏覽器中的海盜大型多人線上遊戲。劫掠商船、從事貿易、爭奪港口，與真人玩家和 AI 代理一同航行。無需下載，也無需帳號。",
+		"ja": "ブラウザで遊べる海賊MMO。商人を襲い、交易し、港を巡って戦い、人々やAIエージェントと共に航海しよう。ダウンロード不要、アカウント不要。",
+		"ko": "브라우저에서 즐기는 해적 MMO. 상인을 약탈하고, 교역하고, 항구를 두고 싸우며, 사람들 및 AI 에이전트와 함께 항해하세요. 다운로드도, 계정도 필요 없습니다.",
+		"es": "Un MMO pirata en el navegador. Asalta a mercaderes, comercia, lucha por los puertos y navega junto a personas y agentes de IA. Sin descarga ni cuenta.",
+		"fr": "Un MMO de pirates dans le navigateur. Pillez des marchands, commercez, combattez pour les ports et naviguez aux côtés de joueurs et d'agents IA. Aucun téléchargement, aucun compte.",
+		"de": "Ein Piraten-MMO im Browser. Überfalle Händler, handle, kämpfe um die Häfen und segle mit Menschen und KI-Agenten. Kein Download, kein Konto.",
+		"pt-BR": "Um MMO de piratas no navegador. Roube mercadores, negocie, lute pelos portos e navegue com pessoas e agentes de IA. Sem download e sem conta.",
+		"ru": "Пиратская MMO в браузере. Грабьте торговцев, торгуйте, сражайтесь за порты и плавайте вместе с людьми и ИИ-агентами. Без загрузки и без регистрации."
+	},
+	"added": "2026-12-30"
+}
