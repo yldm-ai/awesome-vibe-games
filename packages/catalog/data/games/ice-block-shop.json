@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "ice-block-shop",
+	"name": "Ice Block Shop",
+	"creator": "TimeIsSe",
+	"genre": "Story & sim",
+	"link": {
+		"type": "play",
+		"url": "https://slimwangyue.itch.io/ice-block-shop"
+	},
+	"post": "2138062101944152112",
+	"likes": 0,
+	"model": "Claude Opus 5.6 + Claude Opus 5.5",
+	"cover": "ice-block-shop.webp",
+	"summary": {
+		"en": "Buy blocks of ice, chisel out whatever is frozen inside before a crack reaches it, and pay the rent for eight days.",
+		"zh-CN": "购买冰块，在裂缝蔓延到之前凿出冰层里冻住的东西，并支付八天的房租。",
+		"zh-TW": "購買冰塊，在裂痕蔓延到之前鑿出冰層裡凍住的東西，並支付八天的房租。",
+		"ja": "氷のブロックを買い、ひびが届く前に中に凍っているものをノミで掘り出し、8日間の家賃を支払う。",
+		"ko": "얼음 블록을 사고, 금이 닿기 전에 안에 얼어 있는 것을 끌로 파내며, 8일 동안의 집세를 낸다.",
+		"es": "Compra bloques de hielo, extrae con cincel lo que quede congelado dentro antes de que llegue una grieta y paga el alquiler durante ocho días.",
+		"fr": "Achetez des blocs de glace, dégagez au ciseau ce qui est gelé à l'intérieur avant qu'une fissure ne l'atteigne, et payez le loyer pendant huit jours.",
+		"de": "Kaufe Eisblöcke, meißle heraus, was darin eingefroren ist, bevor ein Riss es erreicht, und zahle acht Tage lang die Miete.",
+		"pt-BR": "Compre blocos de gelo, esculpa com formão o que estiver congelado dentro antes que uma rachadura chegue até lá, e pague o aluguel por oito dias.",
+		"ru": "Покупайте блоки льда, выдалбливайте долотом то, что заморожено внутри, пока до этого не добралась трещина, и платите аренду восемь дней."
+	},
+	"added": "2026-12-31"
+}
