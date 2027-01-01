@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/game.schema.json",
+	"slug": "sorry-about-your-roof",
+	"name": "Sorry About Your Roof",
+	"creator": "SunnyByteGames",
+	"genre": "Sandbox",
+	"link": {
+		"type": "play",
+		"url": "https://sunnybyte.itch.io/sorry-about-your-roof"
+	},
+	"post": "2139046451229667670",
+	"likes": 0,
+	"model": "Claude Opus 5.6",
+	"cover": "sorry-about-your-roof.webp",
+	"summary": {
+		"en": "Knock down a snowy town with 12 fireworks while the neighbours complain in the group chat.",
+		"zh-CN": "用 12 发烟花炸塌一座白雪覆盖的小镇，邻居们还在群聊里抱怨。",
+		"zh-TW": "用 12 發煙火炸垮一座白雪覆蓋的小鎮，鄰居們還在群組聊天室裡抱怨。",
+		"ja": "雪に覆われた町を12発の花火で吹き飛ばす。その間、ご近所さんはグループチャットで文句を言い続けている。",
+		"ko": "눈 덮인 마을을 폭죽 12발로 무너뜨리는 동안, 이웃들은 단체 채팅방에서 불평을 늘어놓는다.",
+		"es": "Derriba un pueblo nevado con 12 fuegos artificiales mientras los vecinos se quejan en el chat grupal.",
+		"fr": "Fais tomber une ville enneigée à coups de 12 feux d'artifice pendant que les voisins râlent dans le groupe de discussion.",
+		"de": "Bringe eine verschneite Stadt mit 12 Feuerwerkskörpern zum Einsturz, während die Nachbarn im Gruppenchat meckern.",
+		"pt-BR": "Derrube uma cidade coberta de neve com 12 fogos de artifício enquanto os vizinhos reclamam no grupo do chat.",
+		"ru": "Снеси заснеженный городок 12 фейерверками, пока соседи жалуются в групповом чате."
+	},
+	"added": "2027-01-01"
+}
